@@ -57,6 +57,8 @@
     <string name="alternates_for_n">"ñ"</string>
     <string name="alternates_for_c">"ç"</string>
     <string name="alternates_for_y">"ýÿ"</string>
+    <string name="alternates_for_m">"ъ"</string>
+    <string name="alternates_for_t">"ё"</string>
     <!-- no translation found for alternates_for_z (8206774143334512268) -->
     <skip />
     <string name="tip_long_press">"Удерживайте клавишу, чтобы увидеть варианты с диакритическими знаками (ø, ö и т.д.)"</string>
