@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+**
+** Copyright 2008, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Title for Latin keyboard  -->
+    <string name="english_ime_name">"Екранна клавіатура"</string>
+    <!-- Title for Latin keyboard settings activity / dialog -->
+    <string name="english_ime_settings">"Налаштування екранної клавіатури"</string>
+
+    <!-- Option to provide vibrate/haptic feedback on keypress -->
+    <string name="vibrate_on_keypress">"Вібро при натисканні"</string>
+    <!-- Option to play back sound on keypress in soft keyboard -->
+    <string name="sound_on_keypress">"Звук при натисканні"</string>
+    
+    <!-- Option to enable using nearby keys when correcting/predicting -->
+    <string name="hit_correction">"Виправлення друкарських помилок"</string>
+    
+    <!-- Description for hit_correction  -->
+    <string name="hit_correction_summary">"Виправляти друкарські помилки при наборі"</string>
+    
+    <!-- Option to enable using nearby keys when correcting/predicting in landscape-->
+    <string name="hit_correction_land">"Виправлення в горизонтальній позиції"</string>
+    
+    <!-- Description for hit_correction in landscape -->
+    <string name="hit_correction_land_summary">"Виправляти друкарських помилок при наборі"</string>
+    
+    <!-- Option to automatically correct word on hitting space -->
+    <string name="auto_correction">"Виправлення слів"</string> 
+    
+    <!-- Description for auto_correction -->
+    <string name="auto_correction_summary">"Автоматично виправляти попереднє слово"</string>
+	
+    <!-- Option to enable text prediction -->
+    <string name="prediction">"Передбачення слів"</string>
+    <!-- Category title for text prediction -->
+    <string name="prediction_category">"Налаштування передбачення слів"</string>
+    <!-- Description for text prediction -->
+    <string name="prediction_summary">"Автоматичне закінчення слів при написанні"</string>
+	
+    <!-- Dialog title for auto complete choices -->
+    <string name="auto_complete_dialog_title">"Авто-завершення"</string>
+    
+    <!-- Option to enable text prediction in landscape -->
+    <string name="prediction_landscape">"Збільшити розмір текстового поля"</string> 
+    <!-- Description for text prediction -->
+    <string name="prediction_landscape_summary">"Не пропонувати слова в горизонтальній позиції"</string>
+	
+    <!-- Option to enable auto capitalization of sentences -->
+    <string name="auto_cap">"Міняти першу букву"</string> 
+    <!-- Description for auto cap -->
+    <string name="auto_cap_summary">"Великі букви на початку речень"</string>
+    <!-- Option to enable auto punctuate -->
+    <string name="auto_punctuate">"Авто-пунктуація"</string> 
+    <!-- Description for auto punctuate -->
+    <string name="auto_punctuate_summary"></string>
+    
+    <!-- Option to enable quick fixes -->
+    <string name="quick_fixes">"Швидкі виправлення"</string>
+    <!-- Description for quick fixes -->
+    <string name="quick_fixes_summary">"Виправляти типові помилки"</string>
+    
+    <!-- Option to enable showing suggestions -->
+    <string name="show_suggestions">"Показ пропозицій"</string>
+    <!-- Description for show suggestions -->
+    <string name="show_suggestions_summary">"Показувати пропозиції слів під час написання"</string>
+    
+    <!-- Option to enable auto completion -->
+    <string name="auto_complete">"Авто-завершення"</string>
+    <!-- Description for auto completion -->
+    <string name="auto_complete_summary">"Пробіл + пунктуація автоматично вставляє підсвічене слово"</string>
+    
+    <!-- Array of prediction modes -->
+    <string-array name="prediction_modes">
+        <item>"Жодного"</item>
+        <item>"Простий"</item>
+        <item>"Розширенийй"</item>
+    </string-array>
+    
+    <!-- Don't translate -->
+    <string name="prediction_none" >0</string>
+    <!-- Don't translate -->
+    <string name="prediction_basic">1</string>
+    <!-- Don't translate -->
+    <string name="prediction_full" >2</string>
+
+    <string-array name="prediction_modes_values">
+        <item>@string/prediction_none</item>
+        <item>@string/prediction_basic</item>
+        <item>@string/prediction_full</item>
+    </string-array>
+
+    <!-- Indicates that a word has been added to the dictionary -->
+    <string name="added_word">"<xliff:g id="word">%s</xliff:g> : Збережено"</string>
+    <!-- Accented forms of "a" -->
+    <string name="alternates_for_a">àáâãäåæ</string>
+    <!-- Accented forms of "e" -->
+    <string name="alternates_for_e">èéêë</string>
+    <!-- Accented forms of "i" -->
+    <string name="alternates_for_i">ìíîï</string>
+    <!-- Accented forms of "o" -->
+    <string name="alternates_for_o">òóôõöœø</string>
+    <!-- Accented forms of "u" -->
+    <string name="alternates_for_u">ùúûü</string>
+    <!-- Letters associated with "s" -->
+    <string name="alternates_for_s">§ß</string>
+    <!-- Accented forms of "n" -->
+    <string name="alternates_for_n">ñ</string>
+    <!-- Accented forms of "c" -->
+    <string name="alternates_for_c">ç</string>
+    <!-- Accented forms of "y" -->
+    <string name="alternates_for_y">ýÿ</string>
+    <!-- Accented forms of "z" -->
+    <string name="alternates_for_z"></string>
+    
+    <!-- Tip to long press on keys -->
+    <string name="tip_long_press">"Утримуйте клавішу щоб побачити варіанти з діакритичними знаками (ø, ö і т.д.)"</string>
+    <!-- Tip to dismiss keyboard -->
+    <string name="tip_dismiss">"Натисніть клавішу \"Назад\" \u21B6, щоб закрити клавіатуру в будь-який момент"</string>
+    <!-- Tip to press ?123 to access numbers and symbols -->
+    <string name="tip_access_symbols">"Цифри та символи"</string>    
+    <!-- Tip to long press on typed word to add to dictionary -->
+    <string name="tip_add_to_dictionary">"Натисніть і утримуйте слово зліва, щоб додати його у словник"
+        </string>
+        
+    <!-- Instruction to touch the bubble to continue -->
+    <string name="touch_to_continue">"Натисніть підказку для продовження" »</string>
+    
+    <!-- Instruction to touch the bubble to start typing -->
+    <string name="touch_to_finish">"Натисніть тут щоб закрити підказку та розпочати ввід"</string>
+    
+    <!-- Tutorial tip 1 - The keyboard opens any time you touch a text field -->
+    <string name="tip_to_open_keyboard"><b>"Клавіатура відкривається кожного разу при активації текстового поля"</b></string>
+    
+    <!-- Tutorial tip 2 - Touch and hold a key to view accents (examples) -->
+    <string name="tip_to_view_accents"><b>"Натисніть та утримуйте клавішу щоб переглянути діакритичні знаки\n(ø, ö, ô, ó, і т.д.)</b>
+    </string>
+    
+    <!-- Tutorial tip 3 - How to switch to number/symbol keyboard -->
+    <string name="tip_to_open_symbols"><b>"Перехід до цифр та символів дотиком до цієї клавіші"</b></string>
+    
+    <!-- Tutorial tip 4 - How to switch back to alphabet keyboard -->
+    <string name="tip_to_close_symbols"><b>"Повернення до літер повторним дотиком до цієї клавіші"</b></string>
+    
+    <!-- Tutorial tip 5 - How to launch keyboard settings -->
+    <string name="tip_to_launch_settings"><b>"Натисніть та утримуйте клавішу для зміни налаштувань клавітури, наприклад автоматичного завершення"</b></string>
+    
+    <!-- Tutorial tip 6 - Done with the tutorial -->
+    <string name="tip_to_start_typing"><b>"Спробуйте!"</b></string>
+    
+    
+    <!-- Label for soft enter key when it performs GO action.  Must be short to fit on key! -->
+    <string name="label_go_key">"Перехід"</string>
+    <!-- Label for soft enter key when it performs NEXT action.  Must be short to fit on key! -->
+    <string name="label_next_key">"Далі"</string>
+    <!-- Label for soft enter key when it performs DONE action.  Must be short to fit on key! -->
+    <string name="label_done_key">"Готово"</string>
+    <!-- Label for soft enter key when it performs SEND action.  Must be short to fit on key! -->
+    <string name="label_send_key">"Надісл."</string>
+    <!-- Label for "switch to symbols" key.  Must be short to fit on key! -->
+    <string name="label_symbol_key">\?123</string>
+    <!-- Label for "switch to numeric" key.  Must be short to fit on key! -->
+    <string name="label_phone_key">123</string>
+    <!-- Label for "switch to alphabetic" key.  Must be short to fit on key! -->
+    <string name="label_alpha_key">ABC</string>
+    <!-- Label for ALT modifier key.  Must be short to fit on key! -->
+    <string name="label_alt_key">ALT</string>
+</resources>
