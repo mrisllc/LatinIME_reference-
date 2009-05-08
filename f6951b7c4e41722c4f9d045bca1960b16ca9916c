@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAARH///8Y\u003d",
+        "filename": "res/xml-ru/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2009-05-08T18:38:44Z",
+      "side": 1,
+      "message": "2009",
+      "revId": "f6951b7c4e41722c4f9d045bca1960b16ca9916c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARH///8M\u003d",
+        "filename": "res/xml-ru/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2009-05-08T18:38:44Z",
+      "side": 1,
+      "message": "popup is going to show alternates for e on a y key. You should probably remove all alternates popups except for the ones relevant to Russian - e and b.",
+      "revId": "f6951b7c4e41722c4f9d045bca1960b16ca9916c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARH///8U\u003d",
+        "filename": "res/xml-ru/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2009-05-08T18:38:44Z",
+      "side": 1,
+      "message": "Remove tab character",
+      "revId": "f6951b7c4e41722c4f9d045bca1960b16ca9916c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARH///8Q\u003d",
+        "filename": "res/xml-ru/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2009-05-08T18:38:44Z",
+      "side": 1,
+      "message": "Remove tab character",
+      "revId": "f6951b7c4e41722c4f9d045bca1960b16ca9916c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAARH///8I\u003d",
+        "filename": "res/xml-ru/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1001986
+      },
+      "writtenOn": "2009-05-08T18:38:44Z",
+      "side": 1,
+      "message": "Remove tab character",
+      "revId": "f6951b7c4e41722c4f9d045bca1960b16ca9916c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
