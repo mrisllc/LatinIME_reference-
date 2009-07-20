@@ -704,7 +704,7 @@ public class LatinIME extends InputMethodService
     private void toggleCapsLock() {
         mCapsLock = !mCapsLock;
         if (mKeyboardSwitcher.isAlphabetMode()) {
-            ((LatinKeyboard) mInputView.getKeyboard()).setShiftLocked(mCapsLock);
+            mInputView.setShiftLocked(mCapsLock);
         }
     }
 

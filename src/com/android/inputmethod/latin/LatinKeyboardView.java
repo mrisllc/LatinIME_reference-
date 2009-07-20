@@ -66,6 +66,11 @@ public class LatinKeyboardView extends KeyboardView {
         }
     }
 
+    void setShiftLocked(boolean shiftLocked) {
+        setShifted(shiftLocked);
+        ((LatinKeyboard) getKeyboard()).setShiftLocked(shiftLocked);
+    }
+
     
     /****************************  INSTRUMENTATION  *******************************/
 
