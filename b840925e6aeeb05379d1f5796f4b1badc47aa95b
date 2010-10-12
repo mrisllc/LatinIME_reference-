@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA73//+0A\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zc\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "s/2008/2010/",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+z8\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Ditto for more8 lines in copyright comment.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+z0\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zw\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra spaces in empty line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zs\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zo\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zk\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zg\u003d",
+        "filename": "java/res/xml-es/kbd_qwerty.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zY\u003d",
+        "filename": "java/res/xml-es/popup_punctuation.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Extra space at end of line.\n8 more lines in copyright comment have extra space at end of line.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zU\u003d",
+        "filename": "java/res/xml-es/popup_punctuation.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "s/2008/2010/",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA73//+zQ\u003d",
+        "filename": "java/res/xml-es/popup_punctuation.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2010-10-12T15:19:58Z",
+      "side": 1,
+      "message": "Could you move \",\" Key to the end of this \u003cRow\u003e? That is the default selection position of pop-up mini-keyboard.",
+      "revId": "b840925e6aeeb05379d1f5796f4b1badc47aa95b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
