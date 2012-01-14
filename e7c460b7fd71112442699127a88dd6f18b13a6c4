@@ -52,6 +52,24 @@
       "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAACC3///9o\u003d",
+        "filename": "native/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1003981
+      },
+      "writtenOn": "2012-01-14T01:58:26Z",
+      "side": 1,
+      "message": "Then we should have an unbundled branch.\nIn the unbundled branch use LOCAL_JNI_SHARED_LIBRARIES and in the pastry/master branches use LOCAL_REQUIRED_MODULES.\nOtherwise we will get extra copy of the jni library in the system image or the apk itself.",
+      "parentUuid": "AAACD3////0\u003d",
+      "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
