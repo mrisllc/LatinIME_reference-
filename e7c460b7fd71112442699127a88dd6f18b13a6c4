@@ -34,6 +34,24 @@
       "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAACD3////0\u003d",
+        "filename": "native/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-01-14T01:54:12Z",
+      "side": 1,
+      "message": "LatinIME.apk is being built as an unbundled app.  Should we keep using LOCAL_JNI_SHARED_LIBRARIES then?",
+      "parentUuid": "AAACC3///94\u003d",
+      "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
