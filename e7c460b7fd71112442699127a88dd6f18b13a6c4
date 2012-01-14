@@ -16,6 +16,24 @@
       "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAACC3///94\u003d",
+        "filename": "native/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1003981
+      },
+      "writtenOn": "2012-01-14T01:27:01Z",
+      "side": 1,
+      "message": "I think \"optional\" is the correct tag.\nOn the other hand, we should add libjni_latinime to  LatimeIME\u0027s LOCAL_REQUIRED_MODULES, so if LatimeIME.apk gets installed, libjni_latinime.so will get installed too.\nWe should also remove \"LOCAL_JNI_SHARED_LIBRARIES :\u003d libjni_latinime\" from packages/inputmethods/LatinIME/java/Android.mk.\nWe need LOCAL_JNI_SHARED_LIBRARIES only if it\u0027s built as an unbundled app.",
+      "parentUuid": "AAACD3////8\u003d",
+      "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
