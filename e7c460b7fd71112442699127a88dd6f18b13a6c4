@@ -106,6 +106,24 @@
       "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAACE3///7g\u003d",
+        "filename": "native/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-01-18T23:34:10Z",
+      "side": 1,
+      "message": "Thanks.  Ah, sorry.  I meant packages/inputmethods/LatinIME/java/Android.mk and confirmed it already has \"LOCAL_MODULE_TAGS :\u003d optional\".  Sorry for the confusions.  Thanks.",
+      "parentUuid": "AAACGn////k\u003d",
+      "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
