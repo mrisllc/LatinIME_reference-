@@ -88,6 +88,24 @@
       "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAACGn////k\u003d",
+        "filename": "native/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1003981
+      },
+      "writtenOn": "2012-01-18T23:26:30Z",
+      "side": 1,
+      "message": "Yes.",
+      "parentUuid": "AAACE3///78\u003d",
+      "revId": "e7c460b7fd71112442699127a88dd6f18b13a6c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
