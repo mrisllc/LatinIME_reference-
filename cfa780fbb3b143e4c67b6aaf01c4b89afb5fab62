@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAIvH////8\u003d",
+        "filename": "java/res/xml-sw600dp/rows_esperanto.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-18T15:54:57Z",
+      "side": 1,
+      "message": "2012.  Ditto for all new files in this change.",
+      "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAIvH////s\u003d",
+        "filename": "java/res/xml/method.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-18T15:54:57Z",
+      "side": 1,
+      "message": "\"SupportTouchPositionCorrection\" should not be declared here.  We keep it for subtypes only for backward compatibility.  New subtype shouldn\u0027t have one.",
+      "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAIvH////0\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-18T15:54:57Z",
+      "side": 1,
+      "message": "Please do not use UTF-8 letters in the resource file directly.  Use UTF-8 letters in comments and xml-espace representation in the resource data itself.  Please refer to files for other layouts for reference.",
+      "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAIvH////w\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-18T15:54:57Z",
+      "side": 1,
+      "message": "For more keys, we are now using a tool called maketext as we stopped writing them down in the layout resource files.  Please refer to LatinIME/tools/maketext/res/values-* for details.",
+      "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
