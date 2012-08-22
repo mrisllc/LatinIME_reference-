@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "AAAI2n///+0\u003d",
+        "filename": "java/res/xml/method.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-22T02:39:31Z",
+      "side": 1,
+      "message": "Please go ahead with this for now.\n\nJust as a side note, please note that, after this change is merged to the repository, we may consolidate the \"esperanto\" layout with an other one that shares similar layout, maybe, spanish.\n\nThanks.",
+      "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAIvH////s\u003d",
         "filename": "java/res/xml/method.xml",
         "patchSetId": 4
@@ -64,6 +81,23 @@
       "writtenOn": "2012-08-18T15:54:57Z",
       "side": 1,
       "message": "For more keys, we are now using a tool called maketext as we stopped writing them down in the layout resource files.  Please refer to LatinIME/tools/maketext/res/values-* for details.",
+      "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///+4\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-22T02:39:31Z",
+      "side": 1,
+      "message": "Got it.  Alright with not using maketext for Esperanto.\n\nPlease, however, make use of additionalMoreKeys for numeric characters instead of moreKeys.  Please refer to rowkeys_qwerty1.xml for reference.",
       "revId": "cfa780fbb3b143e4c67b6aaf01c4b89afb5fab62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
