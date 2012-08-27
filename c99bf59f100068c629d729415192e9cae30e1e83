@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI3X///Ts\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "Ě: This doesn\u0027t look a small letter.  Ditto for some of below.",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X///To\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "U+0159:",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X///Tk\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X///Tg\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X///Tc\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "Colon missing.  U+0165:   Ditto for below.",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X///TY\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "Colon missing.  Ditto for below.",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X///TU\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto3.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-27T15:01:26Z",
+      "side": 1,
+      "message": "Missing colon.  U+017A:",
+      "revId": "c99bf59f100068c629d729415192e9cae30e1e83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
