@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI2n///fE\u003d",
+        "filename": "java/res/xml-sw768dp/rows_esperanto.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "This should be 10.167%p because the rowkeys_esperanto2 has 11-keys like spanish ones.",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///fM\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "Commas are missing.",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///fI\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "Remove keyWidth attribute. It causes problems in tablet layouts.",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///fA\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "Could you remove keyHintLabel?",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///e8\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///e4\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///ew\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto3.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "Could you remove keyHintLabel?",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI2n///es\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto3.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-08-28T07:01:45Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
