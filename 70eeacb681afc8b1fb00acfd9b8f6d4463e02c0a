@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAI53///v4\u003d",
+        "filename": "java/res/xml-sw768dp/rows_esperanto.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "Done.\n\nNote that I have been unable to test sw768dp and sw600dp on the emulator. \n\nIt seems that removing /system/app/LatinIME.apk and then installing my own version, apart from being lost after reboot, makes the emulator discard the sw qualifiers.",
+      "parentUuid": "AAAI2n///fE\u003d",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAI2n///fM\u003d",
         "filename": "java/res/xml/rowkeys_esperanto1.xml",
         "patchSetId": 7
@@ -30,6 +48,24 @@
       "writtenOn": "2012-08-28T07:01:45Z",
       "side": 1,
       "message": "Commas are missing.",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI53///xs\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAI2n///fM\u003d",
       "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "AAAI53///wc\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto1.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAI2n///fI\u003d",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAI2n///fA\u003d",
         "filename": "java/res/xml/rowkeys_esperanto2.xml",
         "patchSetId": 7
@@ -64,6 +118,24 @@
       "writtenOn": "2012-08-28T07:01:45Z",
       "side": 1,
       "message": "Could you remove keyHintLabel?",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI53///wU\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "As h and ĥ are really two different consonants the ĥ would normally have a seperate place on a physical keyboard layout.\nTherefore I\u0027d prefer to keep the hint",
+      "parentUuid": "AAAI2n///fA\u003d",
       "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "AAAI53///wE\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "Compared to US/latin keyboards the y has been replaced with ŭ (u with breve) and y is in the moreKeys of ŭ.\n\nHowever, as the ŭ already has a hint (\u00275\u0027) we agreed to have y to here as well, to make a visible hint on where to find the y letter.",
+      "parentUuid": "AAAI2n///e8\u003d",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAI2n///e4\u003d",
         "filename": "java/res/xml/rowkeys_esperanto2.xml",
         "patchSetId": 7
@@ -98,6 +188,24 @@
       "writtenOn": "2012-08-28T07:01:45Z",
       "side": 1,
       "message": "ditto",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI53///wA\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "as above.\nCompared to US/latin keyboards the q has been replaced with ŝ (s cirkumflex) and q is in the moreKeys of ŝ.\n\nAs the ŝ already has a hint (\u00271\u0027) we agreed to have q here as well, to make a visible hint on where to find it.",
+      "parentUuid": "AAAI2n///e4\u003d",
       "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "AAAI53///w4\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto3.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "That would make it hard for the user to type \u0027x\u0027. \nThe x key has been \"replaced\" (compared to a US/latin keyboard) with ĉ (c with cirkumflex) and the hint shows where you\u0027ll find the x key.\n\nIf we remove the hint, those that are used to US/latin keyboards would probaly in the end look for x key under ĉ, but users used to non-latin keyboards would probably have a hard time when they need to type \u0027x\u0027.",
+      "parentUuid": "AAAI2n///ew\u003d",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAI2n///es\u003d",
         "filename": "java/res/xml/rowkeys_esperanto3.xml",
         "patchSetId": 7
@@ -132,6 +258,24 @@
       "writtenOn": "2012-08-28T07:01:45Z",
       "side": 1,
       "message": "ditto",
+      "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI53///wo\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto3.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-08-28T09:58:33Z",
+      "side": 1,
+      "message": "I\u0027d prefer to visualise where the W letter is. \nSurely people will look at V but removing the keyHintLabel would remove the indication that it is long pressable (most keys are long pressable, but people are used to find different accents and so under a long press, not different letters)",
+      "parentUuid": "AAAI2n///es\u003d",
       "revId": "70eeacb681afc8b1fb00acfd9b8f6d4463e02c0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
