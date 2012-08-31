@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI3X//+x8\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-31T08:38:59Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be kept?\n\n \u003c!-- U+00FD: \"ý\" LATIN SMALL LETTER Y WITH ACUTE\t\t\n      U+0177: \"ŷ\" LATIN SMALL LETTER Y WITH CIRCUMFLEX\t\t\n      U+00FF: \"ÿ\" LATIN SMALL LETTER Y WITH DIAERESIS\t\t\n      U+00FE: \"þ\" LATIN SMALL LETTER THORN --\u003e",
+      "revId": "3ed057a058cdea8f116c7c5f4bd7cf2a99f0f27f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI3X//+yA\u003d",
+        "filename": "java/res/xml/rowkeys_esperanto2.xml",
+        "patchSetId": 8
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-08-31T08:38:59Z",
+      "side": 1,
+      "message": "Shouldn\u0027t the below be kept for this key?\n\n latin:moreKeys\u003d\"y,\u0026#x00FD;,\u0026#x0177;,\u0026#x00FF;,\u0026#x00FE;\" /\u003e",
+      "revId": "3ed057a058cdea8f116c7c5f4bd7cf2a99f0f27f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
