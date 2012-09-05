@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAI33//+dg\u003d",
+        "filename": "java/res/values/donottranslate.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-09-05T07:11:58Z",
+      "side": 1,
+      "message": "This string-array is not aimed for adding the new layout.\nThis is for backward compatibility to retain the enabled subtype list when the user is upgrading from pre-JellyBean to JellyBean.",
+      "revId": "7be20cb419f5a12d6f7720b1b5aba5212f8987e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAI5n///Ag\u003d",
         "filename": "java/res/xml/method.xml",
         "patchSetId": 2
