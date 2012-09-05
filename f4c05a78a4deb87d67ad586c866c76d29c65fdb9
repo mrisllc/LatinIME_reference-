@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI7X///ho\u003d",
+        "filename": "java/res/xml/method.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2012-09-05T16:06:03Z",
+      "side": 1,
+      "message": "The above comment says azerty while this line says qwerty.",
+      "revId": "f4c05a78a4deb87d67ad586c866c76d29c65fdb9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
