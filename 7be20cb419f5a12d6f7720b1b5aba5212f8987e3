@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI5n///Ag\u003d",
+        "filename": "java/res/xml/method.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1010081
+      },
+      "writtenOn": "2012-09-05T06:50:56Z",
+      "side": 1,
+      "message": "You might need to remove SupportTouchPositionCorrection.\n\nSee \nhttps://android-review.googlesource.com/#/c/30970/4/java/res/xml/method.xml\n\n\t\nKen Wakasa\t\tAug 18 5:54 PM\n\"SupportTouchPositionCorrection\" should not be declared here. We keep it for subtypes only for backward compatibility. New subtype shouldn\u0027t have one.",
+      "revId": "7be20cb419f5a12d6f7720b1b5aba5212f8987e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
