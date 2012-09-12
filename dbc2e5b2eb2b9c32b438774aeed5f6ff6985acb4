@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAI73///sc\u003d",
+        "filename": "java/res/values-nl-rBE/bools.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-09-12T01:19:53Z",
+      "side": 1,
+      "message": "Extra space at end of line.\nDitto for some comment lines following.",
+      "revId": "dbc2e5b2eb2b9c32b438774aeed5f6ff6985acb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAI73///sY\u003d",
+        "filename": "java/res/values-nl-rBE/bools.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-09-12T01:19:53Z",
+      "side": 1,
+      "message": "Replace \"TAB\" with 4 spaces for indentation.",
+      "revId": "dbc2e5b2eb2b9c32b438774aeed5f6ff6985acb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
