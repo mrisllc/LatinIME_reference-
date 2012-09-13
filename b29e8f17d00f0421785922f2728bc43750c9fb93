@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAJCX////0\u003d",
+        "filename": "java/res/values-nl-rBE/bools.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-09-13T02:15:16Z",
+      "side": 1,
+      "message": "2012",
+      "revId": "b29e8f17d00f0421785922f2728bc43750c9fb93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
