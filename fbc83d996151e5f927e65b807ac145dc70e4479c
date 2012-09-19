@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAJSX////8\u003d",
+        "filename": "java/res/values-nl-rBE/bools.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-09-19T00:36:44Z",
+      "side": 1,
+      "message": "2012, though I\u0027ll take care of this in internal repository.",
+      "revId": "fbc83d996151e5f927e65b807ac145dc70e4479c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
