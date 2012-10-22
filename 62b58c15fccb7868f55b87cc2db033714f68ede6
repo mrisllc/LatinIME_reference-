@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAKgX///AY\u003d",
+        "filename": "java/src/com/android/inputmethod/keyboard/internal/KeyboardTextsSet.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 732,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-10-22T17:22:42Z",
+      "side": 1,
+      "message": "Please don\u0027t edit this file directly. As it is mentioned in the comment at the head of this file, you should edit the resource file under tools/maketext/res/values-\u003clocale\u003e/donottranslate-more-keys.xml. And run the maketext tools to update this auto-generated source file.",
+      "revId": "62b58c15fccb7868f55b87cc2db033714f68ede6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
