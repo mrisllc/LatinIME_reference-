@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAKnn///B0\u003d",
+        "filename": "tools/maketext/res/values-de/donottranslate-more-keys.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2012-10-23T01:56:47Z",
+      "side": 1,
+      "message": "Is this order of diacritics characters OK?\nThe most frequent character should be the first one, and so on.\nCould you confirm the frequency or relevancy of these?",
+      "revId": "82a6f66783681cdc9a18a9df65cd48afa243b609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
