@@ -16,6 +16,24 @@
       "revId": "82a6f66783681cdc9a18a9df65cd48afa243b609",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAKn3////o\u003d",
+        "filename": "tools/maketext/res/values-de/donottranslate-more-keys.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1006474
+      },
+      "writtenOn": "2012-10-23T04:24:02Z",
+      "side": 1,
+      "message": "I already put them in descending order in point of frequency.",
+      "parentUuid": "AAAKnn///B0\u003d",
+      "revId": "82a6f66783681cdc9a18a9df65cd48afa243b609",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
