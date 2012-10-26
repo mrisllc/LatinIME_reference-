@@ -1,0 +1,8 @@
+Code-Review+2: Tadashi G. Takaoka <takaoka@google.com>
+Verified+1: Rick Deckard <deckard@android.com>
+Code-Review+1: Kim Le <elektroschmock78@googlemail.com>
+Submitted-by: Ken Wakasa <kwakasa@google.com>
+Submitted-at: Thu, 25 Oct 2012 22:47:23 -0700
+Reviewed-on: https://android-review.googlesource.com/45190
+Project: platform/packages/inputmethods/LatinIME
+Branch: refs/heads/master
