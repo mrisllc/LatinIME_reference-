@@ -1847,9 +1847,11 @@ public final class KeyboardTextsSet {
         /* 44 */ "\u201C,\u201D,\u201E",
         /* 45 */ "!text/single_laqm_raqm_rtl",
         /* 46 */ "!text/double_laqm_raqm_rtl",
-        /* 47~ */
-        null, null, null, null,
-        /* ~50 */
+        /* 47 */ null,
+        // U+20AA: "₪" NEW SHEQEL SIGN
+        /* 48 */ "\u20AA",
+        /* 49 */ null,
+        /* 50 */ null,
         // U+2605: "★" BLACK STAR
         /* 51 */ "\u2605",
         /* 52 */ null,
