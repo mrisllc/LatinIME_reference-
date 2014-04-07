@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f96f4f39_ad208580",
+        "filename": "java/src/com/android/inputmethod/keyboard/MainKeyboardView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2014-04-07T08:23:56Z",
+      "side": 1,
+      "message": "The values in mOriginCoords are also passed to mPreviewPlacerView at line 671.\nUsing getLocationOnScreen here causes the visual offset to the previews drawn on mPreviewPlacerView, for instance gesture input preview trail and such.",
+      "range": {
+        "startLine": 654,
+        "startChar": 28,
+        "endLine": 654,
+        "endChar": 41
+      },
+      "revId": "d10c8322490ed789a1209cee6c3c1b8dee531fb8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
