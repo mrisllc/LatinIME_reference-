@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "39d4872d_73a8379f",
+        "filename": "native/jni/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-04-09T02:34:34Z",
+      "side": 1,
+      "message": "We\u0027ve started using c++_static in the internal repository. Please make sure not to merge this CL to the internal master branch.",
+      "range": {
+        "startLine": 149,
+        "startChar": 25,
+        "endLine": 149,
+        "endChar": 39
+      },
+      "revId": "ad01b47e82571eb4453c121bd947992bea8ba3fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
