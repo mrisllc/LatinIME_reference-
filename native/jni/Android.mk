@@ -123,6 +123,7 @@ LOCAL_MODULE_TAGS := optional
 
 LOCAL_SDK_VERSION := 14
 LOCAL_NDK_STL_VARIANT := stlport_static
+LOCAL_MULTILIB := 32
 
 include $(BUILD_STATIC_LIBRARY)
 ######################################
@@ -147,6 +148,7 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_SDK_VERSION := 14
 LOCAL_NDK_STL_VARIANT := stlport_static
 LOCAL_LDFLAGS += -ldl
+LOCAL_MULTILIB := 32
 
 include $(BUILD_SHARED_LIBRARY)
 
