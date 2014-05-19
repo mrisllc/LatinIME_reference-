@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f0aac14_ec3e33d6",
+        "filename": "java/res/values/config.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1004338
+      },
+      "writtenOn": "2014-05-19T00:34:09Z",
+      "side": 1,
+      "message": "Although the current solution is not really good, this change is not right either. \n\nhttp://developer.android.com/reference/android/view/HapticFeedbackConstants.html#KEYBOARD_TAP is what Google Keyboard relies on by default when it makes a call to View.performHapticFeedback().\n\nOEMs are expected to tune config_keyboardTapVibePattern per device.",
+      "range": {
+        "startLine": 35,
+        "startChar": 19,
+        "endLine": 35,
+        "endChar": 61
+      },
+      "revId": "689365d54f407a77d81aeb88d32b866134841753",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
