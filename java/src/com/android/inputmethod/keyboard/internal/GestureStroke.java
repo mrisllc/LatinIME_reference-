@@ -383,8 +383,6 @@ public class GestureStroke {
     private static int getDistance(final int x1, final int y1, final int x2, final int y2) {
         final int dx = x1 - x2;
         final int dy = y1 - y2;
-        // Note that, in recent versions of Android, FloatMath is actually slower than
-        // java.lang.Math due to the way the JIT optimizes java.lang.Math.
-        return (int)Math.sqrt(dx * dx + dy * dy);
+        return (int)Math.hypot(dx, dy);
     }
 }
