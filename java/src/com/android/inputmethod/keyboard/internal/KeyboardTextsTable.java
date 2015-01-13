@@ -737,8 +737,8 @@ public final class KeyboardTextsTable {
         /* keyspec_east_slavic_row2_11 */ "\u044D",
         // U+0456: "і" CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I
         /* keyspec_east_slavic_row3_5 */ "\u0456",
-        // U+044A: "ъ" CYRILLIC SMALL LETTER HARD SIGN
-        /* morekeys_cyrillic_soft_sign */ "\u044A",
+        // U+02BC: "ʼ" MODIFIER LETTER APOSTROPHE
+        /* morekeys_cyrillic_soft_sign */ "\u02BC",
     };
 
     /* Locale bg: Bulgarian */
@@ -3645,8 +3645,8 @@ public final class KeyboardTextsTable {
         /* keyspec_east_slavic_row2_11 */ "\u0454",
         // U+0438: "и" CYRILLIC SMALL LETTER I
         /* keyspec_east_slavic_row3_5 */ "\u0438",
-        // U+044A: "ъ" CYRILLIC SMALL LETTER HARD SIGN
-        /* morekeys_cyrillic_soft_sign */ "\u044A",
+        // U+02BC: "ʼ" MODIFIER LETTER APOSTROPHE
+        /* morekeys_cyrillic_soft_sign */ "\u02BC",
         /* keyspec_symbols_1 ~ */
         null, null, null, null, null, null, null, null, null, null, null, null, null, null, null,
         null, null, null, null, null, null, null, null, null, null, null, null, null, null, null,
