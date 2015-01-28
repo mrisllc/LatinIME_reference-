@@ -1123,6 +1123,9 @@ public final class InputLogic {
                         // catch it and have their broken interface react. If you need the keyboard
                         // to do this, you're doing it wrong -- please fix your app.
                         mConnection.deleteSurroundingText(1, 0);
+                        // When the mCommittedTextBeforeComposingText.length() == 0, we should send
+                        // the event to apps.
+                        sendDownUpKeyEvent(KeyEvent.KEYCODE_DEL);
                         return;
                     }
                     final int lengthToDelete =
