@@ -60,6 +60,7 @@ public class ScriptUtils {
         mSpellCheckerLanguageToScript.put("de", SCRIPT_LATIN);
         mSpellCheckerLanguageToScript.put("el", SCRIPT_GREEK);
         mSpellCheckerLanguageToScript.put("en", SCRIPT_LATIN);
+        mSpellCheckerLanguageToScript.put("eo", SCRIPT_LATIN);
         mSpellCheckerLanguageToScript.put("es", SCRIPT_LATIN);
         mSpellCheckerLanguageToScript.put("fi", SCRIPT_LATIN);
         mSpellCheckerLanguageToScript.put("fr", SCRIPT_LATIN);
