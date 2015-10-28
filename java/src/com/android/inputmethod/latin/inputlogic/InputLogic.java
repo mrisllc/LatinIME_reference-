@@ -460,12 +460,13 @@ public final class InputLogic {
         }
 
         Event currentEvent = processedEvent;
+        boolean needEndBatchEdit = true;
         while (null != currentEvent) {
             if (currentEvent.isConsumed()) {
                 handleConsumedEvent(currentEvent, inputTransaction);
             } else if (currentEvent.isFunctionalKeyEvent()) {
-                handleFunctionalEvent(currentEvent, inputTransaction, currentKeyboardScriptId,
-                        handler);
+                needEndBatchEdit &= handleFunctionalEvent(currentEvent, inputTransaction,
+                        currentKeyboardScriptId, handler);
             } else {
                 handleNonFunctionalEvent(currentEvent, inputTransaction, handler);
             }
@@ -486,7 +487,9 @@ public final class InputLogic {
         if (Constants.CODE_DELETE != processedEvent.mKeyCode) {
             mEnteredText = null;
         }
-        mConnection.endBatchEdit();
+        if (needEndBatchEdit) {
+            mConnection.endBatchEdit();
+        }
         return inputTransaction;
     }
 
@@ -640,9 +643,11 @@ public final class InputLogic {
      *
      * @param event The event to handle.
      * @param inputTransaction The transaction in progress.
+     * @return true if the caller needs to call endBatchEdit, otherwise false.
      */
-    private void handleFunctionalEvent(final Event event, final InputTransaction inputTransaction,
-            final int currentKeyboardScriptId, final LatinIME.UIHandler handler) {
+    private boolean handleFunctionalEvent(final Event event,
+            final InputTransaction inputTransaction, final int currentKeyboardScriptId,
+            final LatinIME.UIHandler handler) {
         switch (event.mKeyCode) {
             case Constants.CODE_DELETE:
                 handleBackspaceEvent(event, inputTransaction, currentKeyboardScriptId);
@@ -683,7 +688,9 @@ public final class InputLogic {
                 break;
             case Constants.CODE_LANGUAGE_SWITCH:
                 handleLanguageSwitchKey();
-                break;
+                // No need to call endBatchEdit since handleLanguageSwitchKey finishes the batch
+                // edit.
+                return false;
             case Constants.CODE_EMOJI:
                 // Note: Switching emoji keyboard is being handled in
                 // {@link KeyboardState#onEvent(Event,int)}.
@@ -703,6 +710,7 @@ public final class InputLogic {
             default:
                 throw new RuntimeException("Unknown key code : " + event.mKeyCode);
         }
+        return true;
     }
 
     /**
@@ -1239,6 +1247,9 @@ public final class InputLogic {
      * Handle a press on the language switch key (the "globe key")
      */
     private void handleLanguageSwitchKey() {
+        // Need to finish batch edit session before changing input subtype since switchToNextSubtype
+        // may disconnect InputConnection.
+        mConnection.endBatchEdit();
         mLatinIME.switchToNextSubtype();
     }
 
