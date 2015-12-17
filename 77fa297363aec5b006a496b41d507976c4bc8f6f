@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96cad9dc_5b8007c2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2015-12-17T23:31:48Z",
+      "side": 1,
+      "message": "What does this \"This\" mean?",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 4
+      },
+      "revId": "77fa297363aec5b006a496b41d507976c4bc8f6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6e8d267_42a9729f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2015-12-17T23:31:48Z",
+      "side": 1,
+      "message": "I think the term \"third party\" is a bit confusing and misleading here, because it also implies there is a \"first party\" or something but in the reality even in the Android OS there is no guarantee that all everyone is using EditableInputConnection.",
+      "range": {
+        "startLine": 15,
+        "startChar": 14,
+        "endLine": 15,
+        "endChar": 25
+      },
+      "revId": "77fa297363aec5b006a496b41d507976c4bc8f6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d611b243_7a3bf91d",
+        "filename": "java/src/com/android/inputmethod/latin/inputlogic/InputLogic.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1252,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2015-12-17T23:31:48Z",
+      "side": 1,
+      "message": "Well, this might work for this case, but I still don\u0027t think this a correct reference fix.  Keep in mind that beginBatchEdit() and endBatchEdit() are a kind of recursive lock.  Just calling endBatchEdit() only means that the lock count decreases by 1.  If we want to fix AOSP keyboard correctly, we may want to do following things when the globe key is pressed:\n\n1. If there is an ongoing text composition, then finish it first.\n2. Find a safe point in the LatinIME\u0027s event handling logic where there should never be an on-going batch input, and call mLatinIME.switchToNextSubtype() there.\n\nThat said, doing that would be non-trivial change.  I would recommend discussing with Keisuke-san or someone who is familiar with AOSP code first.",
+      "range": {
+        "startLine": 1250,
+        "startChar": 8,
+        "endLine": 1252,
+        "endChar": 35
+      },
+      "revId": "77fa297363aec5b006a496b41d507976c4bc8f6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
