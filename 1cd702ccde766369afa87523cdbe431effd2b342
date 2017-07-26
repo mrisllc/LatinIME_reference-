@@ -16,6 +16,24 @@
       "revId": "1cd702ccde766369afa87523cdbe431effd2b342",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f923d434_826abe8d",
+        "filename": "tools/dicttool/NativeLib.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-07-26T18:02:17Z",
+      "side": 1,
+      "message": "Ok, I did get this building, just not the Java side of things. I\u0027ll remove this and the mac checks.",
+      "parentUuid": "b444ff32_10a2a7e7",
+      "revId": "1cd702ccde766369afa87523cdbe431effd2b342",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
