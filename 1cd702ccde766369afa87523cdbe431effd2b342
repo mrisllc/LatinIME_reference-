@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b444ff32_10a2a7e7",
+        "filename": "tools/dicttool/NativeLib.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-07-26T17:47:55Z",
+      "side": 1,
+      "message": "I\u0027d remove this too, there shouldn\u0027t be any harm to building it for both.",
+      "revId": "1cd702ccde766369afa87523cdbe431effd2b342",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
