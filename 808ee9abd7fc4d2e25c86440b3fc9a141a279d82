@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55e92f2c_a5a59e3b",
+        "filename": "OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2018-10-05T18:48:12Z",
+      "side": 1,
+      "message": "# Recommended reviewers for general changes.\n# takaoka@google.com\n# yukawa@google.com\n#\n# Recommended reviewers for build rules.\n# dwillemsen@google.com\n#\n# Recommended reviewers for testing related code and build rules.\n# paulduffin@google.com",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 19
+      },
+      "revId": "808ee9abd7fc4d2e25c86440b3fc9a141a279d82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
