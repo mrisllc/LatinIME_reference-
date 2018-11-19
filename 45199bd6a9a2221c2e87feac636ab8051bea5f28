@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "51036532_b433c650",
+        "filename": "NOTICE",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-11-19T18:48:33Z",
+      "side": 1,
+      "message": "Can you confirm that this still shows up in Settings-\u003eAbout phone-\u003eLegal information-\u003eThird-party licenses? I believe that only NOTICE files in the local directory are used. We do search upwards when dealing with MODULE_LICENSE_* files though. If you want, we do support symlinks, so moving this and adding a symlink into java/NOTICE would work.",
+      "revId": "45199bd6a9a2221c2e87feac636ab8051bea5f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
