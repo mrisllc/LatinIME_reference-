@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b8ba112_4d9219c6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2018-11-19T21:53:19Z",
+      "side": 1,
+      "message": "It\u0027s slightly more recommended to only keep one copy, and use a symlink, but either way works.",
+      "range": {
+        "startLine": 20,
+        "startChar": 50,
+        "endLine": 21,
+        "endChar": 56
+      },
+      "revId": "5b85311ab09ed4d8d3dacb235de77f7de8253b1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
