@@ -16,6 +16,24 @@
       "revId": "45199bd6a9a2221c2e87feac636ab8051bea5f28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e3d58cd8_82f4456e",
+        "filename": "NOTICE",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2018-11-20T06:39:04Z",
+      "side": 1,
+      "message": "marking as resolved.",
+      "parentUuid": "51036532_b433c650",
+      "revId": "45199bd6a9a2221c2e87feac636ab8051bea5f28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
