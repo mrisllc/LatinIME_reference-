@@ -22,6 +22,30 @@
       "revId": "5b85311ab09ed4d8d3dacb235de77f7de8253b1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "611fded0_575e4a80",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2018-11-20T06:36:49Z",
+      "side": 1,
+      "message": "Ack. I do understand symlink is more recommended, but I\u0027d like to go in a kind of naive way in case I somehow have to touch files on platforms where things like symlink is not well supported (e.g. on Windows).  I\u0027ll later revisit here to see if I can further simplify things with some upcoming feature in the build system.",
+      "parentUuid": "9b8ba112_4d9219c6",
+      "range": {
+        "startLine": 20,
+        "startChar": 50,
+        "endLine": 21,
+        "endChar": 56
+      },
+      "revId": "5b85311ab09ed4d8d3dacb235de77f7de8253b1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
