@@ -1,0 +1,10 @@
+Code-Review+2: Tadashi G. Takaoka <takaoka@google.com>
+Code-Review+2: Ming-Shin Lu <lumark@google.com>
+Autosubmit+1: Ming-Shin Lu <lumark@google.com>
+Verified+1: Ming-Shin Lu <lumark@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Fri, 05 Jul 2019 06:30:32 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/packages/inputmethods/LatinIME/+/1011160
+Project: platform/packages/inputmethods/LatinIME
+Branch: refs/heads/master
