@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "04bae11d_0531f417",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2019-09-10T21:18:13Z",
+      "side": 1,
+      "message": "Having \"Merged-In\" would make it more obvious that some downstream branches already have the original CL, so let\u0027s do that. (For googlers, see also http://go/automerger-help#using-merged-in )\n\nChange-Id: I0ed6a079af1ed90c75fee1d36d5ce3ef3c41f8ed\nMerged-In: I0ed6a079af1ed90c75fee1d36d5ce3ef3c41f8ed",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 52
+      },
+      "revId": "ea5d0d6876e44b78079a9dff8e081cb51e123bdd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
