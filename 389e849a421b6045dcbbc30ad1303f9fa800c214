@@ -1,0 +1,9 @@
+Code-Review+1: Phil Weaver <pweaver@google.com>
+Code-Review+1: Tarandeep Singh <tarandeep@google.com>
+Code-Review+2: Yohei Yukawa <yukawa@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Ryan Lin <ryanlwlin@google.com>
+Submitted-at: Wed, 04 Dec 2019 08:41:02 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/packages/inputmethods/LatinIME/+/1123278
+Project: platform/packages/inputmethods/LatinIME
+Branch: refs/heads/master
