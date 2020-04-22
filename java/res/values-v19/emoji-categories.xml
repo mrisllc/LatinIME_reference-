@@ -1195,19 +1195,19 @@
         <item>1f51d</item>
         <item>1f6d0</item>
         <item>269b</item>
-        <!-- Removed for lack of color glyph support.  <item>1f549</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>2721</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>2638</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>262f</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>271d</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>2626</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>262a</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>262e</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f54e</item>  -->
+        <item>1f549,fe0f</item>
+        <item>2721,fe0f</item>
+        <item>2638,fe0f</item>
+        <item>262f,fe0f</item>
+        <item>271d,fe0f</item>
+        <item>2626,fe0f</item>
+        <item>262a,fe0f</item>
+        <item>262e,fe0f</item>
+        <item>1f54e,fe0f</item>
         <item>1f52f</item>
         <item>267b</item>
         <item>1f4db</item>
-        <!-- Removed for lack of color glyph support.  <item>269c</item>  -->
+        <item>269c,fe0f</item>
         <item>1f530</item>
         <item>1f531</item>
         <item>2b55</item>
@@ -1438,7 +1438,7 @@
         <item>1f33b</item>
         <item>1f33c</item>
         <item>1f337</item>
-        <!-- Removed for lack of color glyph support.  <item>2618</item>  -->
+        <item>2618,fe0f</item>
         <item>1f331</item>
         <item>1f332</item>
         <item>1f333</item>
@@ -1494,7 +1494,7 @@
         <item>1f61b</item>
         <item>1f61c</item>
         <item>1f61d</item>
-        <!-- Removed for lack of color glyph support.  <item>2639</item>  -->
+        <item>2639,fe0f</item>
         <item>1f641</item>
         <item>1f612</item>
         <item>1f613</item>
@@ -1528,7 +1528,7 @@
         <item>1f479</item>
         <item>1f47a</item>
         <item>1f480</item>
-        <!-- Removed for lack of color glyph support.  <item>2620</item>  -->
+        <item>2620,fe0f</item>
         <item>1f47b</item>
         <item>1f47d</item>
         <item>1f47e</item>
@@ -1558,7 +1558,7 @@
         <item>1f472</item>
         <item>1f473</item>
         <item>1f477</item>
-        <!-- Removed for lack of color glyph support.  <item>26d1</item>  -->
+        <item>26d1,fe0f</item>
         <item>1f478</item>
         <item>1f482</item>
         <item>1f575</item>
@@ -1609,11 +1609,6 @@
         <item>1f469,200d,1f469,200d,1f467</item>
         <item>1f469,200d,1f469,200d,1f467,200d,1f466</item>
         <item>1f469,200d,1f469,200d,1f467,200d,1f467</item>
-        <!-- Removed for lack of color glyph support.  <item>1f3fb</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3fc</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3fd</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3fe</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3ff</item>  -->
         <item>1f4aa</item>
         <item>1f448</item>
         <item>1f449</item>
@@ -1634,7 +1629,7 @@
         <item>1f44b</item>
         <item>1f44f</item>
         <item>1f450</item>
-        <!-- Removed for lack of color glyph support.  <item>270d</item>  -->
+        <item>270d,fe0f</item>
         <item>1f485</item>
         <item>1f442</item>
         <item>1f443</item>
@@ -1658,7 +1653,7 @@
         <item>1f49d</item>
         <item>1f49e</item>
         <item>1f49f</item>
-        <!-- Removed for lack of color glyph support.  <item>2763</item>  -->
+        <item>2763,fe0f</item>
         <item>1f48c</item>
         <item>1f4a4</item>
         <item>1f4a2</item>
@@ -1744,7 +1739,7 @@
         <item>1f61b</item>
         <item>1f61c</item>
         <item>1f61d</item>
-        <!-- Removed for lack of color glyph support.  <item>2639</item>  -->
+        <item>2639,fe0f</item>
         <item>1f641</item>
         <item>1f612</item>
         <item>1f613</item>
@@ -1778,7 +1773,7 @@
         <item>1f479</item>
         <item>1f47a</item>
         <item>1f480</item>
-        <!-- Removed for lack of color glyph support.  <item>2620</item>  -->
+        <item>2620,fe0f</item>
         <item>1f47b</item>
         <item>1f47d</item>
         <item>1f47e</item>
@@ -1808,7 +1803,7 @@
         <item>1f472</item>
         <item>1f473</item>
         <item>1f477</item>
-        <!-- Removed for lack of color glyph support.  <item>26d1</item>  -->
+        <item>26d1,fe0f</item>
         <item>1f478</item>
         <item>1f482</item>
         <item>1f575</item>
@@ -1840,11 +1835,11 @@
         <item>1f48f</item>
         <item>1f491</item>
         <item>1f46a</item>
-        <!-- Removed for lack of color glyph support.  <item>1f3fb</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3fc</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3fd</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3fe</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>1f3ff</item>  -->
+        <item>1f3fb,fe0f</item>
+        <item>1f3fc,fe0f</item>
+        <item>1f3fd,fe0f</item>
+        <item>1f3fe,fe0f</item>
+        <item>1f3ff,fe0f</item>
         <item>1f4aa</item>
         <item>1f448</item>
         <item>1f449</item>
@@ -1865,7 +1860,7 @@
         <item>1f44b</item>
         <item>1f44f</item>
         <item>1f450</item>
-        <!-- Removed for lack of color glyph support.  <item>270d</item>  -->
+        <item>270d,fe0f</item>
         <item>1f485</item>
         <item>1f442</item>
         <item>1f443</item>
@@ -1889,7 +1884,7 @@
         <item>1f49d</item>
         <item>1f49e</item>
         <item>1f49f</item>
-        <!-- Removed for lack of color glyph support.  <item>2763</item>  -->
+        <item>2763,fe0f</item>
         <item>1f48c</item>
         <item>1f4a4</item>
         <item>1f4a2</item>
@@ -2142,28 +2137,28 @@
         <item>1f511</item>
         <item>1f5dd</item>
         <item>1f528</item>
-        <!-- Removed for lack of color glyph support.  <item>26cf</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>2692</item>  -->
+        <item>26cf,fe0f</item>
+        <item>2692,fe0f</item>
         <item>1f6e0</item>
         <item>1f527</item>
         <item>1f529</item>
-        <!-- Removed for lack of color glyph support.  <item>2699</item>  -->
+        <item>2699,fe0f</item>
         <item>1f5dc</item>
-        <!-- Removed for lack of color glyph support.  <item>2697</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>2696</item>  -->
+        <item>2697,fe0f</item>
+        <item>2696,fe0f</item>
         <item>1f517</item>
-        <!-- Removed for lack of color glyph support.  <item>26d3</item>  -->
+        <item>26d3,fe0f</item>
         <item>1f489</item>
         <item>1f48a</item>
         <item>1f5e1</item>
         <item>1f52a</item>
-        <!-- Removed for lack of color glyph support.  <item>2694</item>  -->
+        <item>2694,fe0f</item>
         <item>1f52b</item>
         <item>1f6e1</item>
         <item>1f3f9</item>
         <item>1f6ac</item>
-        <!-- Removed for lack of color glyph support.  <item>26b0</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>26b1</item>  -->
+        <item>26b0,fe0f</item>
+        <item>26b1,fe0f</item>
         <item>1f5ff</item>
         <item>1f6e2</item>
         <item>1f52e</item>
@@ -2205,16 +2200,16 @@
         <item>1f3b3</item>
         <item>26f3</item>
         <item>1f3cc</item>
-        <!-- Removed for lack of color glyph support.  <item>26f8</item>  -->
+        <item>26f8,fe0f</item>
         <item>1f3a3</item>
         <item>1f3bd</item>
         <item>1f3bf</item>
-        <!-- Removed for lack of color glyph support.  <item>26f7</item>  -->
+        <item>26f7,fe0f</item>
         <item>1f3c2</item>
         <item>1f3c4</item>
         <item>1f3c7</item>
         <item>1f3ca</item>
-        <!-- Removed for lack of color glyph support.  <item>26f9</item>  -->
+        <item>26f9,fe0f</item>
         <item>1f3cb</item>
         <item>1f6b4</item>
         <item>1f6b5</item>
@@ -2250,7 +2245,7 @@
         <item>1f310</item>
         <item>1f5fa</item>
         <item>1f3d4</item>
-        <!-- Removed for lack of color glyph support.  <item>26f0</item>  -->
+        <item>26f0,fe0f</item>
         <item>1f30b</item>
         <item>1f5fb</item>
         <item>1f3d5</item>
@@ -2270,7 +2265,7 @@
         <item>1f54b</item>
         <item>1f54c</item>
         <item>1f54d</item>
-        <!-- Removed for lack of color glyph support.  <item>26e9</item>  -->
+        <item>26e9,fe0f</item>
         <item>1f3e2</item>
         <item>1f3e3</item>
         <item>1f3e4</item>
@@ -2350,7 +2345,7 @@
         <item>1f6a3</item>
         <item>1f6a4</item>
         <item>1f6f3</item>
-        <!-- Removed for lack of color glyph support.  <item>26f4</item>  -->
+        <item>26f4,fe0f</item>
         <item>1f6e5</item>
         <item>1f6a2</item>
         <item>2708</item>
@@ -2377,8 +2372,8 @@
         <item>23f3</item>
         <item>231a</item>
         <item>23f0</item>
-        <!-- Removed for lack of color glyph support.  <item>23f1</item>  -->
-        <!-- Removed for lack of color glyph support.  <item>23f2</item>  -->
+        <item>23f1,fe0f</item>
+        <item>23f2,fe0f</item>
         <item>1f570</item>
         <item>1f55b</item>
         <item>1f567</item>
@@ -2425,7 +2420,7 @@
         <item>1f320</item>
         <item>2601</item>
         <item>26c5</item>
-        <!-- Removed for lack of color glyph support.  <item>26c8</item>  -->
+        <item>26c8,fe0f</item>
         <item>1f324</item>
         <item>1f325</item>
         <item>1f326</item>
@@ -2438,14 +2433,14 @@
         <item>1f300</item>
         <item>1f308</item>
         <item>1f302</item>
-        <!-- Removed for lack of color glyph support.  <item>2602</item>  -->
+        <item>2602,fe0f</item>
         <item>2614</item>
-        <!-- Removed for lack of color glyph support.  <item>26f1</item>  -->
+        <item>26f1,fe0f</item>
         <item>26a1</item>
         <item>2744</item>
-        <!-- Removed for lack of color glyph support.  <item>2603</item>  -->
+        <item>2603,fe0f</item>
         <item>26c4</item>
-        <!-- Removed for lack of color glyph support.  <item>2604</item>  -->
+        <item>2604,fe0f</item>
         <item>1f525</item>
         <item>1f4a7</item>
         <item>1f30a</item>
