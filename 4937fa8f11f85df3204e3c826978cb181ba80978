@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "de5f8787_b7b5c70d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2020-07-23T06:00:04Z",
+      "side": 1,
+      "message": "This is the last CL to address the list in the spreadsheet.\nThe remaining word is \"whitelist(ed)\" in dictionary schema.\nI\u0027m hesitate to change it without deep knowledge of it and also tools seems to be broken.\nSo, I didn\u0027t touch it in this CL.\n\nPTAL\n\nThank you.",
+      "revId": "4937fa8f11f85df3204e3c826978cb181ba80978",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
