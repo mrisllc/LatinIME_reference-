@@ -1,0 +1,58 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004139624",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1382602?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5f938aae_b50c8c58",
+        "filename": "java/src/com/android/inputmethod/latin/Suggest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-31T15:34:00Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details.",
+      "range": {
+        "startLine": 228,
+        "startChar": 89,
+        "endLine": 228,
+        "endChar": 98
+      },
+      "revId": "1d9bf42009301bee11ebdafb26ca6a0a18240e84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000004139624",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1382602?revision\u003d1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "003e3c2c_26ddbfc3",
+        "filename": "native/jni/src/dictionary/utils/binary_dictionary_shortcut_iterator.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1550585
+      },
+      "writtenOn": "2020-07-31T15:34:00Z",
+      "side": 1,
+      "message": "Prefer to use inclusive terms like \u0027deny list\u0027 or \u0027allow list\u0027; see https://developers.google.com/style/word-list#blacklist for more details.",
+      "range": {
+        "startLine": 44,
+        "startChar": 63,
+        "endLine": 44,
+        "endChar": 72
+      },
+      "revId": "1d9bf42009301bee11ebdafb26ca6a0a18240e84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
