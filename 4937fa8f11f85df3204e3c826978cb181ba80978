@@ -59,6 +59,30 @@
     },
     {
       "key": {
+        "uuid": "4a6ac1f4_37b782a9",
+        "filename": "java/res/values/config-auto-correction-thresholds.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2020-07-31T18:30:27Z",
+      "side": 1,
+      "message": "Thanks! likely you already fixed this line.",
+      "parentUuid": "a41eddb4_6efdcf35",
+      "range": {
+        "startLine": 40,
+        "startChar": 34,
+        "endLine": 40,
+        "endChar": 40
+      },
+      "revId": "4937fa8f11f85df3204e3c826978cb181ba80978",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7ed5128f_2b18336c",
         "filename": "native/jni/src/dictionary/utils/binary_dictionary_shortcut_iterator.h",
         "patchSetId": 1
@@ -79,6 +103,30 @@
       "revId": "4937fa8f11f85df3204e3c826978cb181ba80978",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eeac3517_f46be4cf",
+        "filename": "native/jni/src/dictionary/utils/binary_dictionary_shortcut_iterator.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2020-07-31T18:30:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ed5128f_2b18336c",
+      "range": {
+        "startLine": 44,
+        "startChar": 63,
+        "endLine": 44,
+        "endChar": 70
+      },
+      "revId": "4937fa8f11f85df3204e3c826978cb181ba80978",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d8a39521_ac60a469",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2020-07-31T18:30:27Z",
+      "side": 1,
+      "message": "Thanks! and I saw your CL fixes most of places.\nI rebased on top of your CL for some remaining.\n\nThank you.",
+      "revId": "0c549e742426431ba9fdcca57d0724224bf13ae2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
