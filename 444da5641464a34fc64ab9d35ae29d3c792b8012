@@ -1,0 +1,11 @@
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Lint+1: james wahome <wahosh.jw@gmail.com>
+Code-Review+2: Tarandeep Singh <tarandeep@google.com>
+Code-Review+2: Ming-Shin Lu <lumark@google.com>
+Submitted-by: Adrian Roos <roosa@google.com>
+Submitted-at: Thu, 13 Aug 2020 10:03:50 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/packages/inputmethods/LatinIME/+/1398188
+Project: platform/packages/inputmethods/LatinIME
+Branch: refs/heads/master
