@@ -360,7 +360,12 @@ public final class SuggestionStripView extends RelativeLayout implements OnClick
         if (!mMoreSuggestionsView.isShowingInParent()) {
             mLastX = (int)me.getX();
             mLastY = (int)me.getY();
-            return mMoreSuggestionsSlidingDetector.onTouchEvent(me);
+            try {
+                return mMoreSuggestionsSlidingDetector.onTouchEvent(me);
+            } catch (Exception e) {
+                e.printStackTrace();
+                return false;
+            }
         }
         if (mMoreSuggestionsView.isInModalMode()) {
             return false;
