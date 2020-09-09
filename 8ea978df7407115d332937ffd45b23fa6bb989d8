@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "993791bb_67aa265b",
+        "filename": "java/src/com/android/inputmethod/latin/suggestions/SuggestionStripView.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2020-09-09T19:13:15Z",
+      "side": 1,
+      "message": "This doesn\u0027t seems right to me, because mMoreSuggestionsSlidingDetector is a final instance and it never be null.\n\nIs any other symptom that can prove this try-catch is reasonable ?",
+      "range": {
+        "startLine": 363,
+        "startChar": 0,
+        "endLine": 368,
+        "endChar": 13
+      },
+      "revId": "8ea978df7407115d332937ffd45b23fa6bb989d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
