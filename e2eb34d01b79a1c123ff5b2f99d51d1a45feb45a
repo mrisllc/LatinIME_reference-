@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31d511dc_367b84bb",
+        "filename": "java/src/com/android/inputmethod/latin/utils/ResourceUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-05-27T06:20:11Z",
+      "side": 1,
+      "message": "Can you give the example about why minKeyboardHeight can be larger than maxKeyboardHeight for this issue ?\n\nIdealy we should not break this assumption to fix with another min/max comparision, not sure if it\u0027s possible to fix with specifiying the reasonable minKeyboardHeight value?",
+      "range": {
+        "startLine": 220,
+        "startChar": 32,
+        "endLine": 220,
+        "endChar": 87
+      },
+      "revId": "e2eb34d01b79a1c123ff5b2f99d51d1a45feb45a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
