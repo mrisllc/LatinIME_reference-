@@ -216,6 +216,13 @@ public final class ResourceUtils {
             minKeyboardHeight = -res.getFraction(
                     R.fraction.config_min_keyboard_height, dm.widthPixels, dm.widthPixels);
         }
+
+        // Fix the special case when minKeyboardHeight is larger than maxKeyboardHeight
+        // Need to make sure the output keyboard height is not larger than maxKeyboardHeight
+        if (minKeyboardHeight > maxKeyboardHeight) {
+            return (int)Math.max(Math.min(keyboardHeight, maxKeyboardHeight), maxKeyboardHeight);
+        }
+
         // Keyboard height will not exceed maxKeyboardHeight and will not be less than
         // minKeyboardHeight.
         return (int)Math.max(Math.min(keyboardHeight, maxKeyboardHeight), minKeyboardHeight);
