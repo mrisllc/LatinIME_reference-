@@ -22,6 +22,30 @@
       },
       "revId": "e2eb34d01b79a1c123ff5b2f99d51d1a45feb45a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f61281ff_c0a57589",
+        "filename": "java/src/com/android/inputmethod/latin/utils/ResourceUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1448528
+      },
+      "writtenOn": "2021-05-27T07:23:38Z",
+      "side": 1,
+      "message": "Please see the log output. \n\n// we can see my test device screen height is 1080\n05-25 18:29:59.697  6449  6449 D hoffc_2 : getDefaultKeyboardHeight: dm \u003d DisplayMetrics{density\u003d3.0, width\u003d2196, height\u003d1080, scaledDensity\u003d3.0, xdpi\u003d318.976, ydpi\u003d319.548}\n\n// However, according to the impl in getDefaultKeyboardHeight function, its output keyboard height  exceeds the screen height 1080.\n// In fact, should make sure the output keyboard height should not higher than its allowed max height.\n05-25 18:29:59.698  6449  6449 D hoffc_2 : getDefaultKeyboardHeight: keyboardHeightInDp \u003d null\n05-25 18:29:59.698  6449  6449 D hoffc_2 : getDefaultKeyboardHeight: keyboardHeight \u003d 616.80005\n05-25 18:29:59.698  6449  6449 D hoffc_3 : getDefaultKeyboardHeight: 33 minKeyboardHeight \u003d -667.44006\n05-25 18:29:59.698  6449  6449 D hoffc_3 : getDefaultKeyboardHeight: 44 minKeyboardHeight \u003d 1357.128\n05-25 18:29:59.698  6449  6449 D hoffc_2 : getDefaultKeyboardHeight: maxKeyboardHeight \u003d 496.80005 minKeyboardHeight \u003d 1357.128\n05-25 18:29:59.868  6449  6449 D hoffc_2 : getKeyboardHeight: defaultKeyboardHeight \u003d 1357 settingsValues.mHasKeyboardResize \u003d false\n05-25 18:29:59.868  6449  6449 D hoffc   : loadKeyboard: keyboardWidth \u003d 2196 keyboardHeight \u003d 1357",
+      "parentUuid": "31d511dc_367b84bb",
+      "range": {
+        "startLine": 220,
+        "startChar": 32,
+        "endLine": 220,
+        "endChar": 87
+      },
+      "revId": "e2eb34d01b79a1c123ff5b2f99d51d1a45feb45a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
