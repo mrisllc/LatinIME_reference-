@@ -46,6 +46,30 @@
       },
       "revId": "e2eb34d01b79a1c123ff5b2f99d51d1a45feb45a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2f0ba30_bda3c33a",
+        "filename": "java/src/com/android/inputmethod/latin/utils/ResourceUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-05-28T05:40:32Z",
+      "side": 1,
+      "message": "Thanks for the analysis. \n\nAs commented in the bug, this issue is the root cause is related keyboard theme context doesn\u0027t updated when device orientation changed.\n\nI\u0027ve submitted https://android-review.googlesource.com/c/platform/packages/inputmethods/LatinIME/+/1721930 to fix this issue.",
+      "parentUuid": "f61281ff_c0a57589",
+      "range": {
+        "startLine": 220,
+        "startChar": 32,
+        "endLine": 220,
+        "endChar": 87
+      },
+      "revId": "e2eb34d01b79a1c123ff5b2f99d51d1a45feb45a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
