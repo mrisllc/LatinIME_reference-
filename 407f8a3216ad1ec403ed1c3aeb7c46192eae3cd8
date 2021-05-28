@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71b7e7e8_d9db9224",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-05-28T02:25:59Z",
+      "side": 1,
+      "message": "This CL is aim to fix the AOSP keyboard issue that the keyboard theme context resource didn\u0027t be upated when the device orientation changed.\n\nPTAL~",
+      "revId": "407f8a3216ad1ec403ed1c3aeb7c46192eae3cd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
