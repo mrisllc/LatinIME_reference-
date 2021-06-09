@@ -1328,7 +1328,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         }
     }
 
-    int getCurrentAutoCapsState() {
+    public int getCurrentAutoCapsState() {
         return mInputLogic.getCurrentAutoCapsState(mSettings.getCurrent());
     }
 
@@ -1995,5 +1995,8 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
             getWindow().getWindow().setNavigationBarColor(
                     visible ? Color.BLACK : Color.TRANSPARENT);
         }
+    }
+    public boolean isCurrentKeyboardIndic() {
+        return mKeyboardSwitcher.isCurrentKeyboardIndic();
     }
 }
