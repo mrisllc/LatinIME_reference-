@@ -126,7 +126,9 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
                 && settingsValues.mIsSplitKeyboardEnabled);
         mKeyboardLayoutSet = builder.build();
         try {
-            mState.onLoadKeyboard(currentAutoCapsState, currentRecapitalizeState);
+            // Can not rely on initial caps-state because it may have been updated 
+            // After build new subtype, need to compute capstate of loaded subtype again
+            mState.onLoadKeyboard(mLatinIME.getCurrentAutoCapsState(), currentRecapitalizeState);
             mKeyboardTextsSet.setLocale(mRichImm.getCurrentSubtypeLocale(), mThemeContext);
         } catch (KeyboardLayoutSetException e) {
             Log.w(TAG, "loading keyboard failed: " + e.mKeyboardId, e.getCause());
@@ -504,5 +506,26 @@ public final class KeyboardSwitcher implements KeyboardState.SwitchActions {
             return ScriptUtils.SCRIPT_UNKNOWN;
         }
         return mKeyboardLayoutSet.getScriptId();
+    }
+
+     // Returns true if keyboard is of Indic Subtype
+     public boolean isCurrentKeyboardIndic() {
+        int currsubtypescript = getCurrentKeyboardScriptId();
+
+        if ((currsubtypescript == ScriptUtils.SCRIPT_BENGALI)   ||
+                (currsubtypescript == ScriptUtils.SCRIPT_DEVANAGARI) ||
+                (currsubtypescript == ScriptUtils.SCRIPT_KANNADA)   ||
+                (currsubtypescript == ScriptUtils.SCRIPT_MALAYALAM) ||
+                (currsubtypescript == ScriptUtils.SCRIPT_TAMIL)     ||
+                (currsubtypescript == ScriptUtils.SCRIPT_TELUGU)    ||
+                (currsubtypescript == ScriptUtils.SCRIPT_GEORGIAN)  ||
+                (currsubtypescript == ScriptUtils.SCRIPT_KHMER)     ||
+                (currsubtypescript == ScriptUtils.SCRIPT_LAO)       ||
+                (currsubtypescript == ScriptUtils.SCRIPT_MYANMAR)   ||
+                (currsubtypescript == ScriptUtils.SCRIPT_SINHALA)   ||
+                (currsubtypescript == ScriptUtils.SCRIPT_THAI)) {
+            return true ;
+        }
+        return false ;
     }
 }

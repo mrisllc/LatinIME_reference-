@@ -1758,6 +1758,11 @@ public final class InputLogic {
     public int getCurrentAutoCapsState(final SettingsValues settingsValues) {
         if (!settingsValues.mAutoCap) return Constants.TextUtils.CAP_MODE_OFF;
 
+        // For indic keyboard return caps state as false because caps state has significance
+        // only for upper and lower case keyboard switch scripts(latin/cyrillic)
+        if (mLatinIME.isCurrentKeyboardIndic()) {
+            return Constants.TextUtils.CAP_MODE_OFF;
+        }
         final EditorInfo ei = getCurrentInputEditorInfo();
         if (ei == null) return Constants.TextUtils.CAP_MODE_OFF;
         final int inputType = ei.inputType;
