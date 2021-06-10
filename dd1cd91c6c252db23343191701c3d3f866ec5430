@@ -1,0 +1,30 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000011641912",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1733392?revision\u003d2",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "1a6377cc_691e5cc6",
+        "filename": "java/src/com/android/inputmethod/keyboard/KeyboardSwitcher.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2021-06-10T11:09:12Z",
+      "side": 1,
+      "message": "Please remove the trailing whitespace.",
+      "range": {
+        "startLine": 129,
+        "startChar": 82,
+        "endLine": 129,
+        "endChar": 83
+      },
+      "revId": "dd1cd91c6c252db23343191701c3d3f866ec5430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
