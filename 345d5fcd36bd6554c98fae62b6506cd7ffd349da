@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3792e446_9b5e907e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2021-08-26T22:01:06Z",
+      "side": 1,
+      "message": "Can you elaborate a bit more about why we should not update mCurDisplayId and other fields when onEvaluateInputViewShown() returns false?\n\nYour commit message is explaining what this commit is changing, but it\u0027d be nice if why we should change the logic is also mentioned.",
+      "range": {
+        "startLine": 9,
+        "startChar": 35,
+        "endLine": 10,
+        "endChar": 45
+      },
+      "revId": "345d5fcd36bd6554c98fae62b6506cd7ffd349da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
