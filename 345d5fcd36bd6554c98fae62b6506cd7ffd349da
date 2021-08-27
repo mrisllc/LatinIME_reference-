@@ -22,6 +22,53 @@
       },
       "revId": "345d5fcd36bd6554c98fae62b6506cd7ffd349da",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d9df9e9_5047aace",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-08-27T02:23:51Z",
+      "side": 1,
+      "message": "+1. \nWe need more information about why it\u0027s necessary to keep the current keyboard theme when when onEvaluateInputViewShown() returns false.",
+      "parentUuid": "3792e446_9b5e907e",
+      "range": {
+        "startLine": 9,
+        "startChar": 35,
+        "endLine": 10,
+        "endChar": 45
+      },
+      "revId": "345d5fcd36bd6554c98fae62b6506cd7ffd349da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10535d0a_1b4bb6e0",
+        "filename": "java/src/com/android/inputmethod/latin/LatinIME.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2021-08-27T02:23:51Z",
+      "side": 1,
+      "message": "BTW, I feel this could be a bit more complicated if we have to add more and more check to update keyboard theme.\n\nCan we extract this check to a local variable to be more clear? like:\n\n        final boolean displayResourcesChanged \u003d mCurDisplayId !\u003d newDisplayId\n                || !mDisplayContext.getResources().getConfiguration().equals(\n                getResources().getConfiguration());",
+      "range": {
+        "startLine": 806,
+        "startChar": 42,
+        "endLine": 808,
+        "endChar": 67
+      },
+      "revId": "345d5fcd36bd6554c98fae62b6506cd7ffd349da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
