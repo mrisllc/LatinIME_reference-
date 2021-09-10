@@ -803,6 +803,10 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         // create new display context and re-init keyboard layout with this context.
         final WindowManager wm = getSystemService(WindowManager.class);
         final int newDisplayId = wm.getDefaultDisplay().getDisplayId();
+        SettingsValues settingsValues = mSettings.getCurrent();
+        if(!onEvaluateInputViewShown() && settingsValues.mHasHardwareKeyboard) {
+            return;
+        }
         if (mCurDisplayId != newDisplayId || !mDisplayContext.getResources().getConfiguration()
                         .equals(getResources().getConfiguration())) {
             mCurDisplayId = newDisplayId;
