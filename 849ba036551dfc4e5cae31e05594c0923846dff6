@@ -16,6 +16,23 @@
       "message": "This layout exists in CyanogenMod then LineageOS since 2016 and is known to be used by several people since then. The change has been advertised and discussed on the BÉPO mailing list multiple times since then. The author of the inspirational blog post was also contacted to get authorization to credit him (even though I had come to a similar layout simplification by myself beforehand and I think anybody knowledgeable enough would be able to).",
       "revId": "849ba036551dfc4e5cae31e05594c0923846dff6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cee92e5_55ee4817",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1899946
+      },
+      "writtenOn": "2021-10-10T20:28:20Z",
+      "side": 1,
+      "message": "Link to the corresponding merge in LineageOS 18 (merges for previous releases available from the page): https://review.lineageos.org/c/LineageOS/android_packages_inputmethods_LatinIME/+/289399",
+      "revId": "849ba036551dfc4e5cae31e05594c0923846dff6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
