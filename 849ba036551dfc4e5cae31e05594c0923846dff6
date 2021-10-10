@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8875c51_b97ce730",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1899946
+      },
+      "writtenOn": "2021-10-10T20:23:10Z",
+      "side": 1,
+      "message": "This layout exists in CyanogenMod then LineageOS since 2016 and is known to be used by several people since then. The change has been advertised and discussed on the BÉPO mailing list multiple times since then. The author of the inspirational blog post was also contacted to get authorization to credit him (even though I had come to a similar layout simplification by myself beforehand and I think anybody knowledgeable enough would be able to).",
+      "revId": "849ba036551dfc4e5cae31e05594c0923846dff6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
