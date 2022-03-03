@@ -33,6 +33,24 @@
       "message": "Hello Md Rifat, is there a bug/feature request associated with this change? I\u0027m trying to understand the background/motivation for the proposed change.",
       "revId": "d50162e65312c0c9581915c67655dd11c593f815",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9986131e_594da775",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1941461
+      },
+      "writtenOn": "2022-03-03T16:19:39Z",
+      "side": 1,
+      "message": "Actually, no. There is no bug/feature request.\nBut the previous Akkhor layout is not popular in Bangladesh. And most people use third-party keyboard applications for Bengali typing. (This may be the reason there is no feature request in the first place.)\nSo, I replaced that with a popular one. It is widely used in Bangladesh for Bengali typing on the computer.",
+      "parentUuid": "c484f8cc_4eebfd8b",
+      "revId": "d50162e65312c0c9581915c67655dd11c593f815",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
