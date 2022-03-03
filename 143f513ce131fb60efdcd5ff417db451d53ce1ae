@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44d401c5_d83251ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1941461
+      },
+      "writtenOn": "2022-03-03T13:58:09Z",
+      "side": 1,
+      "message": "Dictionary file for Bengali (Bangladesh)",
+      "revId": "143f513ce131fb60efdcd5ff417db451d53ce1ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
