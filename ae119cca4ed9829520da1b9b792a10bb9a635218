@@ -22,6 +22,30 @@
       },
       "revId": "ae119cca4ed9829520da1b9b792a10bb9a635218",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3240d2e1_4fe87de5",
+        "filename": "tests/src/com/android/inputmethod/keyboard/layout/expected/ExpectedKeyOutput.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1003824
+      },
+      "writtenOn": "2022-10-17T03:18:54Z",
+      "side": 1,
+      "message": "Thanks.\n  mtext.equals(text)\nis right.",
+      "parentUuid": "349a7327_5327cd96",
+      "range": {
+        "startLine": 134,
+        "startChar": 12,
+        "endLine": 134,
+        "endChar": 32
+      },
+      "revId": "ae119cca4ed9829520da1b9b792a10bb9a635218",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
