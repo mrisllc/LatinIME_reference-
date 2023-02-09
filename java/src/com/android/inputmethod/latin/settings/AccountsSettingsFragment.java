@@ -298,7 +298,7 @@ public final class AccountsSettingsFragment extends SubScreenFragment {
             mAccountSwitcher.setSummary("");
             return;
         } else if (managedProfileBeingDetected) {
-            // If we are determining eligiblity, we show empty summaries.
+            // If we are determining eligibility, we show empty summaries.
             // Once we have some deterministic result, we set summaries based on different results.
             mEnableSyncPreference.setSummary("");
             mAccountSwitcher.setSummary("");
