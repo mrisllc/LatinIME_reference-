@@ -68,6 +68,7 @@ class ProximityInfoUtils {
                     keyCount, x, y, primaryKey, locale, codeToKeyMap, proximities);
         }
 
+#if defined(FLAG_DO_PROFILE) || defined(FLAG_DBG)
         if (DEBUG_PROXIMITY_CHARS) {
             for (int i = 0; i < inputSize; ++i) {
                 AKLOGI("---");
@@ -79,6 +80,7 @@ class ProximityInfoUtils {
                 }
             }
         }
+#endif
     }
 
     static AK_FORCE_INLINE int getStartIndexFromCoordinates(const int x, const int y,

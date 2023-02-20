@@ -53,6 +53,7 @@ void TrieMap::dump(const int from, const int to) const {
     for (int i = from; i < to; ++i) {
         AKLOGI("Entry[%d]: %x, %x", i, readField0(i), readField1(i));
     }
+#if defined(FLAG_DO_PROFILE) || defined(FLAG_DBG)
     int unusedRegionSize = 0;
     for (int i = 1; i <= MAX_NUM_OF_ENTRIES_IN_ONE_LEVEL; ++i) {
         int index = readEmptyTableLink(i);
@@ -62,6 +63,7 @@ void TrieMap::dump(const int from, const int to) const {
         }
     }
     AKLOGI("Unused Size: %d", unusedRegionSize);
+#endif
 }
 
 int TrieMap::getNextLevelBitmapEntryIndex(const int key, const int bitmapEntryIndex) {
