@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "582941d5_54fbad33",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1983885
+      },
+      "writtenOn": "2023-03-16T02:58:00Z",
+      "side": 1,
+      "message": "Hi dear module owners, would you please help to review this patch?\n\nAccording to recent experience we did some improvement with patchset 2. We use the C++ 17 attribute [[maybe_unused]] for the potentially unused variables instead of the precompiled directive \"#ifdef\".",
+      "revId": "c5967ae7b037053048adde4f5f31b7df1d68ac20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
