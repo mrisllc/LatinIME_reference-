@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8301fd9_09f615b1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2023-03-16T17:00:50Z",
+      "side": 1,
+      "message": "used for logging",
+      "range": {
+        "startLine": 27,
+        "startChar": 16,
+        "endLine": 27,
+        "endChar": 20
+      },
+      "revId": "c5967ae7b037053048adde4f5f31b7df1d68ac20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "582941d5_54fbad33",
@@ -14,6 +37,23 @@
       "writtenOn": "2023-03-16T02:58:00Z",
       "side": 1,
       "message": "Hi dear module owners, would you please help to review this patch?\n\nAccording to recent experience we did some improvement with patchset 2. We use the C++ 17 attribute [[maybe_unused]] for the potentially unused variables instead of the precompiled directive \"#ifdef\".",
+      "revId": "c5967ae7b037053048adde4f5f31b7df1d68ac20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1dad354e_c7eca041",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2023-03-16T17:00:50Z",
+      "side": 1,
+      "message": "Thanks for the contibution!\n\nThe unused variables removal and adding supressed warning attribute makes sense to me, only one nitpicking for the comment message, please update it before merging this CL.",
       "revId": "c5967ae7b037053048adde4f5f31b7df1d68ac20",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
