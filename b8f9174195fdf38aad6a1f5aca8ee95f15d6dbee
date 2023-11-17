@@ -33,6 +33,23 @@
       "message": "Hi Bob and Ming-Shin, would you please help to review this patch? thanks",
       "revId": "b8f9174195fdf38aad6a1f5aca8ee95f15d6dbee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2db01fc4_ece54e2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2023-11-17T07:22:33Z",
+      "side": 1,
+      "message": "Hi,\n\nThanks for the CL.\n\nJust a reminder, can you update the bug link in the commit message to let us know what erroneous behavior would be and what it looks after including this CL ?\n\nThat would be helpful for us to review this.",
+      "revId": "b8f9174195fdf38aad6a1f5aca8ee95f15d6dbee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
