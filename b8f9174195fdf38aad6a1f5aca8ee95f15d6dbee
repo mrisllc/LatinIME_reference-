@@ -50,6 +50,24 @@
       "message": "Hi,\n\nThanks for the CL.\n\nJust a reminder, can you update the bug link in the commit message to let us know what erroneous behavior would be and what it looks after including this CL ?\n\nThat would be helpful for us to review this.",
       "revId": "b8f9174195fdf38aad6a1f5aca8ee95f15d6dbee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fceb8b6_cdcb4845",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1315793
+      },
+      "writtenOn": "2023-11-17T07:26:14Z",
+      "side": 1,
+      "message": "ah, looked at the change, it could just a very simple fix to place the color config into the right place.",
+      "parentUuid": "2db01fc4_ece54e2f",
+      "revId": "b8f9174195fdf38aad6a1f5aca8ee95f15d6dbee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
