@@ -15,6 +15,7 @@
  */
 
 package com.android.inputmethod.latin;
+import android.text.Editable;
 
 import com.android.inputmethod.annotations.UsedForTesting;
 import com.android.inputmethod.event.CombinerChain;
@@ -30,6 +31,8 @@ import com.android.inputmethod.latin.define.DecoderSpecificConstants;
 
 import java.util.ArrayList;
 import java.util.Collections;
+
+import android.util.Log;
 
 import javax.annotation.Nonnull;
 
@@ -306,6 +309,11 @@ public final class WordComposer {
      */
     public String getTypedWord() {
         return mTypedWordCache.toString();
+    }
+
+    @Override
+    public void finalize() {
+        if (mTypedWordCache instanceof Editable) ((Editable) mTypedWordCache).clear();
     }
 
     /**
