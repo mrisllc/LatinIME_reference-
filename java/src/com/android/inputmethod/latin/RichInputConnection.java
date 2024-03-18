@@ -20,6 +20,7 @@ import android.inputmethodservice.InputMethodService;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.SystemClock;
+import android.text.Editable;
 import android.text.SpannableStringBuilder;
 import android.text.TextUtils;
 import android.text.style.CharacterStyle;
@@ -129,6 +130,17 @@ public final class RichInputConnection implements PrivateCommandPerformer {
     private InputConnection mIC;
     private int mNestLevel;
 
+    @Override
+    public void finalize() {
+        mCommittedTextBeforeComposingText.replace(0,
+            mCommittedTextBeforeComposingText.length(),
+            " ".repeat(mCommittedTextBeforeComposingText.length()));
+
+        mComposingText.replace(0, mComposingText.length(), " ".repeat(mComposingText.length()));
+
+        mTempObjectForCommitText.clear();
+    }
+
     /**
      * The timestamp of the last slow InputConnection operation
      */
@@ -187,6 +199,8 @@ public final class RichInputConnection implements PrivateCommandPerformer {
             Log.e(TAG, DebugLogUtils.getStackTrace(2));
             Log.e(TAG, "Exp <> Actual : " + mExpectedSelStart + " <> " + et.selectionStart);
         }
+        if (beforeCursor instanceof Editable) ((Editable) beforeCursor).clear();
+        internal.replace(0, internal.length(), " ".repeat(internal.length()));
     }
 
     public void beginBatchEdit() {
@@ -269,6 +283,7 @@ public final class RichInputConnection implements PrivateCommandPerformer {
             return false;
         }
         mCommittedTextBeforeComposingText.append(textBeforeCursor);
+        if (textBeforeCursor instanceof Editable) ((Editable)textBeforeCursor).clear();
         return true;
     }
 
@@ -650,6 +665,7 @@ public final class RichInputConnection implements PrivateCommandPerformer {
             mIC.commitCompletion(completionInfo);
         }
         if (DEBUG_PREVIOUS_TEXT) checkConsistencyForDebug();
+        if (text instanceof Editable) ((Editable) text).clear();
     }
 
     @SuppressWarnings("unused")
@@ -750,10 +766,13 @@ public final class RichInputConnection implements PrivateCommandPerformer {
         // We don't use TextUtils#concat because it copies all spans without respect to their
         // nature. If the text includes a PARAGRAPH span and it has been split, then
         // TextUtils#concat will crash when it tries to concat both sides of it.
-        return new TextRange(
-                SpannableStringUtils.concatWithNonParagraphSuggestionSpansOnly(before, after),
-                        startIndexInBefore, before.length() + endIndexInAfter, before.length(),
-                        hasUrlSpans);
+        TextRange toRet = new TextRange(
+            SpannableStringUtils.concatWithNonParagraphSuggestionSpansOnly(before, after),
+                    startIndexInBefore, before.length() + endIndexInAfter, before.length(),
+                    hasUrlSpans);
+        if (before instanceof Editable) ((Editable) before).clear();
+        if (after instanceof Editable) ((Editable) after).clear();
+        return toRet;
     }
 
     public boolean isCursorTouchingWord(final SpacingAndPunctuations spacingAndPunctuations,
@@ -788,6 +807,7 @@ public final class RichInputConnection implements PrivateCommandPerformer {
                 || spacingAndPunctuations.isWordConnector(codePointAfterCursor)) {
             return false;
         }
+        if (after instanceof Editable) ((Editable) after).clear();
         return true;
     }
 
