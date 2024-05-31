@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bc015f2_56ecf08e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1802129
+      },
+      "writtenOn": "2024-05-31T11:56:28Z",
+      "side": 1,
+      "message": "Updated patchset",
+      "revId": "01cd7a493105fc398e30298a044067df0559cf63",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
