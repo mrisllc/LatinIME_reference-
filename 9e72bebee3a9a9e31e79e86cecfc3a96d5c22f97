@@ -50,6 +50,24 @@
       "message": "Can this be merged now?",
       "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4f2cd8d_2932df36",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1994450
+      },
+      "writtenOn": "2024-06-03T07:56:38Z",
+      "side": 1,
+      "message": "No, you still needs the code owner\u0027s approval",
+      "parentUuid": "198a883d_3ee7a887",
+      "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
