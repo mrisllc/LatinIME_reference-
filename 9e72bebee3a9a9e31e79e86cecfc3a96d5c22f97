@@ -68,6 +68,24 @@
       "parentUuid": "198a883d_3ee7a887",
       "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "441d523d_5a5fab8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1802129
+      },
+      "writtenOn": "2024-06-03T07:59:44Z",
+      "side": 1,
+      "message": "Hi Ziqi, the code owners seem to be inactive/not replying since a while, this change is active since last 3 months and still is not reviewed/merged.",
+      "parentUuid": "a4f2cd8d_2932df36",
+      "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
