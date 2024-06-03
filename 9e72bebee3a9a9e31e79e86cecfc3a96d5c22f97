@@ -86,6 +86,23 @@
       "parentUuid": "a4f2cd8d_2932df36",
       "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "719c0c1b_9ec0308b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1994450
+      },
+      "writtenOn": "2024-06-03T08:05:50Z",
+      "side": 1,
+      "message": "Add code owners into reviewers because I don\u0027t own the code.",
+      "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
