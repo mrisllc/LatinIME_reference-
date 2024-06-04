@@ -51,6 +51,166 @@
       "parentUuid": "6d647db4_66959438",
       "revId": "e4b071d854904624262002f6ce68183bdd12ae8b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ddce1f67_b7ceaece",
+        "filename": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2024-06-04T18:44:54Z",
+      "side": 1,
+      "message": "Is this really helpful?\n\nHave you ever tried formal event callbacks such as `InputMethodService#onDestroy()`?",
+      "range": {
+        "startLine": 135,
+        "startChar": 4,
+        "endLine": 135,
+        "endChar": 26
+      },
+      "revId": "e4b071d854904624262002f6ce68183bdd12ae8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "555240b9_9a3cfadf",
+        "filename": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2024-06-04T18:44:54Z",
+      "side": 1,
+      "message": "Consider creating a utility method.",
+      "range": {
+        "startLine": 203,
+        "startChar": 8,
+        "endLine": 203,
+        "endChar": 80
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "81f0b7d4_47c54ed0",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 203,
+                "startChar": 0,
+                "endLine": 204,
+                "endChar": 0
+              },
+              "replacement": "        clearEditable(beforeCursor);\n"
+            },
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 287,
+                "startChar": 0,
+                "endLine": 288,
+                "endChar": 0
+              },
+              "replacement": "        clearEditable(textBeforeCursor);\n"
+            },
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 669,
+                "startChar": 0,
+                "endLine": 670,
+                "endChar": 0
+              },
+              "replacement": "        clearEditable(text);\n"
+            },
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 774,
+                "startChar": 0,
+                "endLine": 776,
+                "endChar": 0
+              },
+              "replacement": "        clearEditable(before);\n        clearEditable(after);\n"
+            },
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 811,
+                "startChar": 0,
+                "endLine": 812,
+                "endChar": 0
+              },
+              "replacement": "        clearEditable(after);\n"
+            },
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 1054,
+                "startChar": 0,
+                "endLine": 1054,
+                "endChar": 0
+              },
+              "replacement": "\n    private static void clearEditable(final CharSequence text) {\n        if (text instanceof Editable) ((Editable) text).clear();\n    }\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e4b071d854904624262002f6ce68183bdd12ae8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a2dd60e_acc9eb75",
+        "filename": "java/src/com/android/inputmethod/latin/WordComposer.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2024-06-04T18:44:54Z",
+      "side": 1,
+      "message": "Is this necessary?",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 24
+      },
+      "revId": "e4b071d854904624262002f6ce68183bdd12ae8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e92e8eb1_4ff03dda",
+        "filename": "java/src/com/android/inputmethod/latin/WordComposer.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1042793
+      },
+      "writtenOn": "2024-06-04T18:44:54Z",
+      "side": 1,
+      "message": "Instead of relying on `finalize()`, consider propagating clear signal up from the `InputMethodService` to `WordComposer` through `InputLogic`.\n\nIf you ever want to rely on things like `finalize()`, then consider creating something like `SafeEditable` or something like that when let `LatinIme` use it, instead of introducing the dependency on `finalize()` into the main logic of `LatinIme`",
+      "range": {
+        "startLine": 314,
+        "startChar": 4,
+        "endLine": 315,
+        "endChar": 26
+      },
+      "revId": "e4b071d854904624262002f6ce68183bdd12ae8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
