@@ -169,6 +169,47 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c1e953c3_05c4c5fb",
+        "filename": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 774,
+      "author": {
+        "id": 1933925
+      },
+      "writtenOn": "2024-06-05T06:15:23Z",
+      "side": 1,
+      "message": "I am still learning the context, but simply leaving a comment on the style.\n\nPlease add braces to single statement block. The Java style guide says \"Braces are used with if, else, for, do and while statements, even when the body is empty or contains only a single statement.\" This applies to other places too.",
+      "range": {
+        "startLine": 774,
+        "startChar": 8,
+        "endLine": 774,
+        "endChar": 68
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ede66aa9_96f18b70",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "java/src/com/android/inputmethod/latin/RichInputConnection.java",
+              "range": {
+                "startLine": 774,
+                "startChar": 0,
+                "endLine": 776,
+                "endChar": 0
+              },
+              "replacement": "        if (before instanceof Editable) {\n            ((Editable) before).clear();\n        }\n        if (after instanceof Editable) {\n            ((Editable) after).clear();\n        }\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e4b071d854904624262002f6ce68183bdd12ae8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7a2dd60e_acc9eb75",
         "filename": "java/src/com/android/inputmethod/latin/WordComposer.java",
         "patchSetId": 5
