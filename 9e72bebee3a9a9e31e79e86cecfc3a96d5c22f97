@@ -174,6 +174,29 @@
       "parentUuid": "8c6f093a_c550211c",
       "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fc9f971_26d2a330",
+        "filename": "java/src/com/android/inputmethod/dictionarypack/DictionaryService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2024-06-19T15:07:29Z",
+      "side": 1,
+      "message": "```suggestion\n        // Set the package name to ensure the PendingIntent is only delivered to trusted components\n        updateIntent.setPackage(context.getPackageName());\n        int pendingIntentFlags \u003d PendingIntent.FLAG_CANCEL_CURRENT;\n        if (android.os.Build.VERSION.SDK_INT \u003e\u003d 23) {\n            pendingIntentFlags |\u003d PendingIntent.FLAG_IMMUTABLE;\n        }\n        final PendingIntent pendingIntent \u003d PendingIntent.getBroadcast(context, 0,\n                updateIntent, pendingIntentFlags);\n\n```",
+      "range": {
+        "startLine": 232,
+        "startChar": 0,
+        "endLine": 248,
+        "endChar": 0
+      },
+      "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
