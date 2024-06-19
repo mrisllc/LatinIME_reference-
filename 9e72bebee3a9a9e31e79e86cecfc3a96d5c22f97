@@ -197,6 +197,30 @@
       },
       "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e510423_e02ef345",
+        "filename": "java/src/com/android/inputmethod/dictionarypack/DictionaryService.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1802129
+      },
+      "writtenOn": "2024-06-19T15:28:22Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "9fc9f971_26d2a330",
+      "range": {
+        "startLine": 232,
+        "startChar": 0,
+        "endLine": 248,
+        "endChar": 0
+      },
+      "revId": "9e72bebee3a9a9e31e79e86cecfc3a96d5c22f97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
