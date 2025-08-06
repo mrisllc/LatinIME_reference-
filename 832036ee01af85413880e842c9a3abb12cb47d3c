@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2c833c8_6ea4f76a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4278389
+      },
+      "writtenOn": "2025-08-06T21:36:18Z",
+      "side": 1,
+      "message": "Hello, I would be glad if you could take a look when you have a moment.",
+      "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
