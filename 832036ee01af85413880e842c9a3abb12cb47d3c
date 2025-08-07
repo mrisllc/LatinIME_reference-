@@ -51,6 +51,121 @@
       "parentUuid": "c3bd8ba3_05514e27",
       "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce927971_85f6ad0e",
+        "filename": "java/src/com/android/inputmethod/keyboard/internal/KeyboardTextsTable.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2806,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-08-07T08:38:39Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Lines longer than 100 characters should be wrapped to improve readability; see h...\n\nLines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details. See go/ayeaye-long-lines for ayeaye-specific info.\n\nTo rerun the analyzer locally, run: `alint -- -c CheckContents`\n\nFor more information, see go/alint.",
+      "range": {
+        "startLine": 2806,
+        "startChar": 0,
+        "endLine": 2806,
+        "endChar": 102
+      },
+      "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4534e99_821a3f5d",
+        "filename": "tests/src/com/android/inputmethod/keyboard/layout/tests/TestsTurkish.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-08-07T08:38:39Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Package android.test.suitebuilder.annotation is deprecated. Please use the corre...\n\nPackage android.test.suitebuilder.annotation is deprecated. Please use the corresponding classes in package androidx.test.filters\n\nTo rerun the analyzer locally, run: `alint -- -c CheckContents`\n\nFor more information, see go/alint.",
+      "range": {
+        "startLine": 19,
+        "startChar": 7,
+        "endLine": 19,
+        "endChar": 54
+      },
+      "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31c9554d_e963199c",
+        "filename": "tests/src/com/android/inputmethod/keyboard/layout/tests/TestsTurkish.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-08-07T08:38:39Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Lines longer than 100 characters should be wrapped to improve readability; see h...\n\nLines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details. See go/ayeaye-long-lines for ayeaye-specific info.\n\nTo rerun the analyzer locally, run: `alint -- -c CheckContents`\n\nFor more information, see go/alint.",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 110
+      },
+      "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebc238e4_a5089bfb",
+        "filename": "tests/src/com/android/inputmethod/keyboard/layout/tests/TestsTurkish.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-08-07T08:38:39Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Lines longer than 100 characters should be wrapped to improve readability; see h...\n\nLines longer than 100 characters should be wrapped to improve readability; see https://source.android.com/setup/contribute/code-style#limit-line-length for more details. See go/ayeaye-long-lines for ayeaye-specific info.\n\nTo rerun the analyzer locally, run: `alint -- -c CheckContents`\n\nFor more information, see go/alint.",
+      "range": {
+        "startLine": 45,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 114
+      },
+      "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9c403a6_26dacb08",
+        "filename": "tests/src/com/android/inputmethod/keyboard/layout/tests/TestsTurkishQwerty.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-08-07T08:38:39Z",
+      "side": 1,
+      "message": "Please fix this WARNING reported by Check Contents: Package android.test.suitebuilder.annotation is deprecated. Please use the corre...\n\nPackage android.test.suitebuilder.annotation is deprecated. Please use the corresponding classes in package androidx.test.filters\n\nTo rerun the analyzer locally, run: `alint -- -c CheckContents`\n\nFor more information, see go/alint.",
+      "range": {
+        "startLine": 19,
+        "startChar": 7,
+        "endLine": 19,
+        "endChar": 54
+      },
+      "revId": "832036ee01af85413880e842c9a3abb12cb47d3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
