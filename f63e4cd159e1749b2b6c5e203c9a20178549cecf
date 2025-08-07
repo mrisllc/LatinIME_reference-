@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09429c20_7cd0c469",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4278389
+      },
+      "writtenOn": "2025-08-07T18:22:57Z",
+      "side": 1,
+      "message": "Update: redundant more keys are disabled after addressing g key pop up bug.",
+      "revId": "f63e4cd159e1749b2b6c5e203c9a20178549cecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
