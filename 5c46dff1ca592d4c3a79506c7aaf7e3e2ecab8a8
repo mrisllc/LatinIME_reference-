@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ce6e461_ff07c25f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-19T02:26:06Z",
+      "side": 1,
+      "message": "Hi! I am creating keyboards for rare languages for 11 years and now want to include them in Android system level. Starting with Tuvan want to add over 100 langauges here.",
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
