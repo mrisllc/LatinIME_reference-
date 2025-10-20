@@ -16,6 +16,92 @@
       "message": "Hi! I am creating keyboards for rare languages for 11 years and now want to include them in Android system level. Starting with Tuvan want to add over 100 langauges here.",
       "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87778563_403c6933",
+        "filename": "java/res/xml/kbd_tuvan.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-10-20T08:14:11Z",
+      "side": 1,
+      "message": "`2025` here and in the other new files",
+      "range": {
+        "startLine": 5,
+        "startChar": 13,
+        "endLine": 5,
+        "endChar": 17
+      },
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ad7f0c3_e7e969f7",
+        "filename": "java/res/xml/method.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 764,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-10-20T08:14:11Z",
+      "side": 1,
+      "message": "can we put this at the beginning and match the order of the other subtype definitions (icon, label, subtypeId, ...)?",
+      "range": {
+        "startLine": 762,
+        "startChar": 37,
+        "endLine": 764,
+        "endChar": 53
+      },
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a7a17b2_9961f7a9",
+        "filename": "java/res/xml/rowkeys_tuvan1.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-10-20T08:14:11Z",
+      "side": 1,
+      "message": "nit: remove indent to match next line",
+      "range": {
+        "startLine": 70,
+        "startChar": 4,
+        "endLine": 70,
+        "endChar": 8
+      },
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad2fd6e2_ad310f5c",
+        "filename": "java/res/xml/rows_tuvan.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-10-20T08:14:11Z",
+      "side": 1,
+      "message": "nit: add newline at the end of the file",
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
