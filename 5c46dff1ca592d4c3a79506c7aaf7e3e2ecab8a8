@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd748ff5_b4bab0dc",
+        "filename": "java/res/xml/kbd_tuvan.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-21T08:13:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87778563_403c6933",
+      "range": {
+        "startLine": 5,
+        "startChar": 13,
+        "endLine": 5,
+        "endChar": 17
+      },
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ad7f0c3_e7e969f7",
@@ -54,6 +78,30 @@
       "writtenOn": "2025-10-20T08:14:11Z",
       "side": 1,
       "message": "can we put this at the beginning and match the order of the other subtype definitions (icon, label, subtypeId, ...)?",
+      "range": {
+        "startLine": 762,
+        "startChar": 37,
+        "endLine": 764,
+        "endChar": 53
+      },
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10dc58e5_2685e295",
+        "filename": "java/res/xml/method.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 764,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-21T08:13:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9ad7f0c3_e7e969f7",
       "range": {
         "startLine": 762,
         "startChar": 37,
@@ -87,6 +135,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "89a767d2_157bf0bc",
+        "filename": "java/res/xml/rowkeys_tuvan1.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-21T08:13:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5a7a17b2_9961f7a9",
+      "range": {
+        "startLine": 70,
+        "startChar": 4,
+        "endLine": 70,
+        "endChar": 8
+      },
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ad2fd6e2_ad310f5c",
@@ -100,6 +172,24 @@
       "writtenOn": "2025-10-20T08:14:11Z",
       "side": 1,
       "message": "nit: add newline at the end of the file",
+      "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89c31c38_20ba872f",
+        "filename": "java/res/xml/rows_tuvan.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-21T08:13:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad2fd6e2_ad310f5c",
       "revId": "5c46dff1ca592d4c3a79506c7aaf7e3e2ecab8a8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
