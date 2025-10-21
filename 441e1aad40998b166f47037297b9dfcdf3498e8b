@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "46eb5fa1_c818db43",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-21T09:33:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f68fd57_c4ccdc50",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 48
+      },
+      "revId": "441e1aad40998b166f47037297b9dfcdf3498e8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "285d1405_014af0d0",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -54,6 +78,30 @@
       "writtenOn": "2025-10-21T08:58:44Z",
       "side": 1,
       "message": "nit: Let\u0027s order these alphabetically",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 46
+      },
+      "revId": "441e1aad40998b166f47037297b9dfcdf3498e8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9374ea5_75256f29",
+        "filename": "java/res/xml/keyboard_layout_set_tuvan.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-21T09:33:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ce86a41_056a13c1",
       "range": {
         "startLine": 23,
         "startChar": 0,
