@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df0c04ff_050f7ccf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-23T07:01:54Z",
+      "side": 1,
+      "message": "I have a question:\n\nCan I create a layout (for the 4-row version and for other languages) with fewer files by combining these XML files?",
+      "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
