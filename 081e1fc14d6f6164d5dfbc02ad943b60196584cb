@@ -16,6 +16,41 @@
       "message": "I have a question:\n\nCan I create a layout (for the 4-row version and for other languages) with fewer files by combining these XML files?",
       "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13951d77_e5d2ae7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-24T02:55:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "df0c04ff_050f7ccf",
+      "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6af27239_459a2171",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-24T02:55:47Z",
+      "side": 1,
+      "message": "I\u0027ll use this idea with next layouts",
+      "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
