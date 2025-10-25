@@ -68,6 +68,24 @@
       "message": "I have merged this internally (ag/36466028). It will be included in the next update.",
       "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2461985_ca7ac912",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4307370
+      },
+      "writtenOn": "2025-10-25T20:05:11Z",
+      "side": 1,
+      "message": "\u003e I have merged this internally (ag/36466028). It will be included in the next update.\n\nThank you!\nTell me more plz about next steps? Next statuses to real release in Android OS, when people can see that in their devices...",
+      "parentUuid": "49b4b315_8c7cec45",
+      "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
