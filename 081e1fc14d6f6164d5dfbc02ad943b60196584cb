@@ -157,6 +157,24 @@
       "parentUuid": "072882b7_9e6ac9dc",
       "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c67d0313_9ffb2295",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-12-16T14:36:41Z",
+      "side": 1,
+      "message": "You can abandon this change, as it will be included in a future AOSP release.",
+      "parentUuid": "e8f06c5e_92b98cae",
+      "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
