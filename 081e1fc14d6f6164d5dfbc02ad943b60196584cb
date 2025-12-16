@@ -121,6 +121,24 @@
       "message": "Hi Adrian / Taran,\ncould you please take a look when you have a moment?\nThis CL adds a Tuvan (tyv) keyboard layout, based on an existing community layout.\nI need some votes from you.\n\nThanks!",
       "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "072882b7_9e6ac9dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1987832
+      },
+      "writtenOn": "2025-12-16T08:40:27Z",
+      "side": 1,
+      "message": "The CL was already merged internally (ag/36466028).",
+      "parentUuid": "05845a4b_f2c2d9cb",
+      "revId": "081e1fc14d6f6164d5dfbc02ad943b60196584cb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
