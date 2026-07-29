@@ -1,4 +1,4 @@
-// Copyright (C) 2014 The Android Open Source Project
+// Copyright (C) 2014-2026 The Android Open Source Project
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -13,18 +13,74 @@
 // limitations under the License.
 
 package {
-    // See: http://go/android-license-faq
-    // A large-scale-change added 'default_applicable_licenses' to import
-    // all of the 'license_kinds' from "packages_inputmethods_LatinIME_license"
-    // to get the below license kinds:
-    //   SPDX-license-identifier-Apache-2.0
-    default_applicable_licenses: ["packages_inputmethods_LatinIME_license"],
+        default_applicable_licenses: ["packages_inputmethods_LatinIME_common_license"],
+            default_visibility: ["//packages/inputmethods/LatinIME:__subpackages__"],
+}
+
+license {
+        name: "packages_inputmethods_LatinIME_common_license",
+            visibility: ["//visibility:private"],
+                license_kinds: [
+                            "SPDX-license-identifier-Apache-2.0",
+                ],
+                    license_text: [
+                                "LICENSE",
+                    ],
 }
 
 java_library {
-    name: "latinime-common",
-    host_supported: true,
-    srcs: ["src/**/*.java"],
-    static_libs: ["jsr305"],
-    sdk_version: "21",
+        name: "latinime-common",
+            host_supported: true,
+                device_supported: true,
+
+                    srcs: [
+                                "src/**/*.java",
+                                        "src/**/*.kt",
+                    ],
+
+                        static_libs: [
+                                    "androidx.annotation_annotation",
+                                            "kotlinx_coroutines_android",
+                        ],
+
+                            sdk_version: "current",
+                                min_sdk_version: "21",
+                                    java_version: "17",
+
+                                        javacflags: [
+                                                    "-O",
+                                                            "-Xlint:unchecked",
+                                        ],
+
+                                            kotlincflags: [
+                                                        "-Xno-call-assertions",
+                                                                "-Xno-param-assertions",
+                                                                        "-Xno-receiver-assertions",
+                                                                                "-Xjvm-default=all-compatibility",
+                                            ],
+
+                                                errorprone: {
+                                                            enabled: true,
+                                                                    javacflags: [
+                                                                                    "-Xep:NullAway:ERROR",
+                                                                    ],
+                                                },
+
+                                                    apex_available: [
+                                                                "//apex/com.android.inputmethod",
+                                                                        "platform",
+                                                    ],
+}
+
+                                                    ]
+                                                                    ]
+                                                }
+                                            ]
+                                        ]
+                        ]
+                    ]
+}
+                    ]
+                ]
+}
 }
