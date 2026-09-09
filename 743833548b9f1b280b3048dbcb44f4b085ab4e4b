@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "576dd117_ab1b5095",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 3658290
+      },
+      "writtenOn": "2026-09-09T13:36:26Z",
+      "side": 1,
+      "message": "The documentation suggests that assigning ownership to an mdb group does not work in Gerrit. Is the documentation wrong in this case or am I misunderstanding something?\n\nhttps://android-review.googlesource.com/plugins/code-owners/Documentation/backend-find-owners.html#groups:~:text\u003dGroups%20are%20not%20supported%20in%20OWNERS%20files%20and%20assigning%20code%20ownership%20to%20them%20is%20not%20possible.\n\nhttps://yaqs.corp.google.com/eng/q/3792977565757472768",
+      "range": {
+        "startLine": 5,
+        "startChar": 94,
+        "endLine": 5,
+        "endChar": 121
+      },
+      "revId": "743833548b9f1b280b3048dbcb44f4b085ab4e4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
